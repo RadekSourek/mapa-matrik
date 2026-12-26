@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "902fa480-b5ac-477d-a66f-4db49e2e2b81",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/902fa480-b5ac-477d-a66f-4db49e2e2b81",
+ "signature": "589",
+ "parish": "Havlíčkova Borová",
+ "records": {
+  "N": "1651–1721",
+  "O": "1651–1721",
+  "Z": "1651–1721"
+ },
+ "scans": 273,
+ "places": [
+  "Hájek",
+  "Havlíčkova Borová",
+  "Jitkov",
+  "Oudoleň",
+  "Peršíkov",
+  "Slavětín",
+  "Střížov",
+  "Vepřová",
+  "Železné Horky",
+  "Bílek",
+  "Chlum",
+  "Křivý Dvůr",
+  "Markvartice",
+  "Modlíkov",
+  "Sobíňov",
+  "Staré Ransko"
+ ],
+ "place_codes": {
+  "Havlíčkova Borová": 37966,
+  "Jitkov": 117064,
+  "Oudoleň": 117072,
+  "Peršíkov": 37974,
+  "Slavětín": 117081,
+  "Střížov": 158054,
+  "Železné Horky": 196118,
+  "Bílek": 52876,
+  "Modlíkov": 97829,
+  "Sobíňov": 152005,
+  "Staré Ransko": 154636
+ },
+ "points": [
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1702,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1668,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1706,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1713,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1716,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1719,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1719,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1704,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1706,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

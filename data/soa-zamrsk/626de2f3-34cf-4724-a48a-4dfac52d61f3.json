@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "626de2f3-34cf-4724-a48a-4dfac52d61f3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/626de2f3-34cf-4724-a48a-4dfac52d61f3",
+ "signature": "4851",
+ "parish": "Leština u Světlé",
+ "records": {
+  "N": "1694–1770",
+  "O": "1694–1770",
+  "Z": "1694–1770"
+ },
+ "scans": 486,
+ "places": [
+  "Bačkov",
+  "Dobrnice",
+  "Hora",
+  "Hroznětín",
+  "Chraňbož",
+  "Leština u Světlé",
+  "Lubno",
+  "Ovesná Lhota",
+  "Sázavka",
+  "Štěpánov",
+  "Vrbice",
+  "Zboží",
+  "Nová Ves u Leštiny",
+  "Okrouhlík",
+  "Vlkaneč"
+ ],
+ "place_codes": {
+  "Bačkov": 787,
+  "Dobrnice": 80535,
+  "Hroznětín": 23680,
+  "Leština u Světlé": 80543,
+  "Lubno": 795,
+  "Ovesná Lhota": 117129,
+  "Sázavka": 146285,
+  "Štěpánov": 80551,
+  "Vrbice": 80560,
+  "Zboží": 809,
+  "Nová Ves u Leštiny": 105899
+ },
+ "points": [
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 349,
+   "type": "O",
+   "year": 1768,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 484,
+   "type": "Z",
+   "year": 1770,
+   "months": "IX",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

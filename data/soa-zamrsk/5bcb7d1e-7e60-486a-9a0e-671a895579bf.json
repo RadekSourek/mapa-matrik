@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5bcb7d1e-7e60-486a-9a0e-671a895579bf",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5bcb7d1e-7e60-486a-9a0e-671a895579bf",
+ "signature": "154-1",
+ "parish": "Starý Rokytník",
+ "records": {
+  "N": "1709–1743",
+  "O": "1709–1743",
+  "Z": "1709–1743"
+ },
+ "scans": 234,
+ "places": [
+  "Bohuslavice",
+  "Nový Rokytník",
+  "Starý Rokytník"
+ ],
+ "place_codes": {
+  "Bohuslavice": 6556,
+  "Nový Rokytník": 155179,
+  "Starý Rokytník": 155195
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1715,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1712,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

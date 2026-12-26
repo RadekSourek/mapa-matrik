@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "6676",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6676",
+ "signature": "Kolín 05",
+ "parish": "Kolín",
+ "records": {
+  "N": "1718–1761"
+ },
+ "scans": 873,
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1722,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

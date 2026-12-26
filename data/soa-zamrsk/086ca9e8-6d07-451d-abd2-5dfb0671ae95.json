@@ -12,6 +12,13 @@
  },
  "points": [
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 79,
    "type": "N",
    "year": 1766,
@@ -41,6 +48,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "153472fd-a162-4aef-9cd6-d680384cf42d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/153472fd-a162-4aef-9cd6-d680384cf42d",
+ "signature": "2567",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "O": "1743–1784"
+ },
+ "scans": 151,
+ "places": [
+  "Dolní Bohušice",
+  "Horní Bohušice",
+  "Broumova Lhota",
+  "Dolní Březinka",
+  "Horní Březinka",
+  "Dobrá nad Sázavou",
+  "Dolní Dlužiny",
+  "Druhanov",
+  "Horní Dlužiny",
+  "Kunemil",
+  "Leštinka",
+  "Lipnička",
+  "Kučerův Mlýn",
+  "Bradáčův Mlýn",
+  "Spálený Mlýn",
+  "Ředkovský Mlýn",
+  "Mrzkovice",
+  "Nová Ves"
+ ],
+ "place_codes": {
+  "Broumova Lhota": 12831,
+  "Dolní Březinka": 28771,
+  "Horní Březinka": 28789,
+  "Dolní Dlužiny": 26719,
+  "Druhanov": 32662,
+  "Horní Dlužiny": 26727,
+  "Kunemil": 146277,
+  "Leštinka": 100188,
+  "Lipnička": 84221,
+  "Mrzkovice": 100196
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1767,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

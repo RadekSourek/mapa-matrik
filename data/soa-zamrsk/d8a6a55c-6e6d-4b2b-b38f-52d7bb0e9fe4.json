@@ -21,11 +21,39 @@
  "scans": 353,
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1695,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 18,
    "type": "N",
    "year": 1696,
    "page": "22–23",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1712,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1715,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1716,
+   "months": "XII",
+   "by": "RadekSourek"
   },
   {
    "scan": 135,
@@ -42,12 +70,33 @@
    "by": "mikerCZ"
   },
   {
+   "scan": 177,
+   "type": "N",
+   "year": 1739,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1694,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 211,
    "type": "O",
    "year": 1694,
    "year_to": 1696,
    "page": "2–3",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1707,
+   "months": "X",
+   "by": "RadekSourek"
   },
   {
    "scan": 234,
@@ -72,12 +121,65 @@
    "year_to": 1735,
    "page": "82–83",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1735,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1738,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1742,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1716,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1724,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1741,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1742,
+   "months": "V",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

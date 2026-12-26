@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "12824",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12824",
+ "signature": "Svojšice 02",
+ "parish": "Svojšice",
+ "records": {
+  "N": "1733–1801"
+ },
+ "scans": 237,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1770,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

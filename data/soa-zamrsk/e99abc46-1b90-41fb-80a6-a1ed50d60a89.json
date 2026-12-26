@@ -11,16 +11,146 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "Z",
+   "year": 1704,
+   "months": "IV–V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1707,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1709,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1710,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1711,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1712,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1713,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1714,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1715,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1716,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1721,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1728,
+   "months": "III–IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1728,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1730,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 182,
    "type": "Z",
    "year": 1731,
    "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1733,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1733,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1733,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1740,
+   "months": "XI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 251

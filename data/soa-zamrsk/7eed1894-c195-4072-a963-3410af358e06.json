@@ -1,0 +1,987 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "7eed1894-c195-4072-a963-3410af358e06",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7eed1894-c195-4072-a963-3410af358e06",
+ "signature": "1095",
+ "parish": "Dolní Dobrouč",
+ "records": {
+  "N": "1670–1713",
+  "O": "1670–1713",
+  "Z": "1670–1713"
+ },
+ "scans": 378,
+ "places": [
+  "Čermná",
+  "Dolní Dobrouč",
+  "Horní Dobrouč",
+  "Jakubovice",
+  "Lanšperk",
+  "Ostrov",
+  "Petrovice",
+  "Verměřovice"
+ ],
+ "place_codes": {
+  "Dolní Dobrouč": 28916,
+  "Horní Dobrouč": 42773,
+  "Jakubovice": 56570,
+  "Lanšperk": 79031,
+  "Ostrov": 115991,
+  "Petrovice": 120146,
+  "Verměřovice": 180084
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1678,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1679,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1680,
+   "months": "I–II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1680,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1681,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1681,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1682,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1682,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1682,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1683,
+   "months": "V–VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1683,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1683,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1684,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1684,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1684,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1684,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1685,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1685,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1685,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1686,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1687,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1687,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1687,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1687,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1688,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1688,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1689,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1689,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1689,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1690,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1690,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1690,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1690,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1691,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1692,
+   "months": "I–II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1692,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1692,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1692,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1693,
+   "months": "I–II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1694,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1694,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1694,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1694,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1695,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1696,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1697,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1697,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1697,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1697,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1697,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1698,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1699,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1700,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1700,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1700,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1701,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1702,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1702,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1702,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1703,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1704,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1679,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1679,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1679,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1680,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1680,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1681,
+   "months": "IX–X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1682,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1682,
+   "months": "V–IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1682,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1683,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1684,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1684,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1686,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1687,
+   "months": "II–IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1689,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1691,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1692,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1693,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 262,
+   "type": "O",
+   "year": 1695,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 266,
+   "type": "O",
+   "year": 1696,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1697,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1699,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1699,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 274,
+   "type": "O",
+   "year": 1699,
+   "year_to": 1700,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1700,
+   "months": "V–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1701,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1701,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1702,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1704,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1704,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1705,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 289,
+   "type": "O",
+   "year": 1705,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1679,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1680,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1685,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1687,
+   "months": "VI–VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1689,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1690,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1692,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1692,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1695,
+   "months": "III–XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1701,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1703,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1708,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1706,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1706,
+   "months": "VII–IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1706,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1707,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 339,
+   "type": "O",
+   "year": 1707,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1708,
+   "months": "I–II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1709,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1709,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 346,
+   "type": "O",
+   "year": 1709,
+   "months": "X–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 347,
+   "type": "O",
+   "year": 1710,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 352,
+   "type": "O",
+   "year": 1710,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 358,
+   "type": "O",
+   "year": 1712,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 360,
+   "type": "O",
+   "year": 1712,
+   "months": "VII–VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1712,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 368,
+   "type": "O",
+   "year": 1670,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 369,
+   "type": "O",
+   "year": 1671,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 370,
+   "type": "O",
+   "year": 1673,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 371,
+   "type": "O",
+   "year": 1674,
+   "months": "VII–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 372,
+   "type": "O",
+   "year": 1675,
+   "months": "II–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 374,
+   "type": "O",
+   "year": 1677,
+   "months": "V–VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 375,
+   "type": "O",
+   "year": 1677,
+   "months": "VIII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

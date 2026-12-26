@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "fc306af8-e0ee-4a94-bb62-f2535b44d7de",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fc306af8-e0ee-4a94-bb62-f2535b44d7de",
+ "signature": "154-2",
+ "parish": "Starý Rokytník",
+ "records": {
+  "N": "1744–1784",
+  "O": "1744–1784",
+  "Z": "1744–1784"
+ },
+ "scans": 271,
+ "places": [
+  "Bohuslavice",
+  "Nový Rokytník",
+  "Nový Sedloňov",
+  "Starý Rokytník"
+ ],
+ "place_codes": {
+  "Bohuslavice": 6556,
+  "Nový Rokytník": 155179,
+  "Starý Rokytník": 155195
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1762,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1765,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1778,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1776,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1745,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1748,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1769,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1782,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

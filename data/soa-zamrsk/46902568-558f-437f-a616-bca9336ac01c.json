@@ -17,6 +17,20 @@
    "by": "schranka"
   },
   {
+   "scan": 20,
+   "type": "Z",
+   "year": 1745,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1758,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 46,
    "type": "Z",
    "year": 1760,
@@ -27,6 +41,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 125

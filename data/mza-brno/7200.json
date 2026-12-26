@@ -18,6 +18,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 27,
+   "type": "N",
+   "year": 1760,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 113,
    "type": "N",
    "year": 1780,
@@ -39,6 +46,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -24,6 +24,20 @@
  "district": "Kutná Hora",
  "points": [
   {
+   "scan": 78,
+   "type": "N",
+   "year": 1708,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1716,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 242,
    "type": "N",
    "year": 1736,
@@ -39,6 +53,20 @@
    "months": "II",
    "page": "480–481",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1741,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 403,
+   "type": "O",
+   "year": 1707,
+   "months": "I",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -49,6 +77,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

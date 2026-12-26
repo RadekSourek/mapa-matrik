@@ -88,6 +88,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 213,
+   "type": "O",
+   "year": 1778,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 228,
    "type": "Z",
    "year": 1765,
@@ -103,6 +110,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

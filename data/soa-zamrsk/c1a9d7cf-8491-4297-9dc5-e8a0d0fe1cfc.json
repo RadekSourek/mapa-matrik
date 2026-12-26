@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "c1a9d7cf-8491-4297-9dc5-e8a0d0fe1cfc",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c1a9d7cf-8491-4297-9dc5-e8a0d0fe1cfc",
+ "signature": "64-12",
+ "parish": "Jablonné nad Orlicí",
+ "records": {
+  "Z": "1717–1760"
+ },
+ "scans": 381,
+ "places": [
+  "Bystřec",
+  "Čenkovice",
+  "Dolní Heřmanice",
+  "Horní Heřmanice",
+  "Jablonné nad Orlicí",
+  "Jamné nad Orlicí",
+  "Lubník",
+  "Orličky",
+  "Valteřice",
+  "Výprachtice"
+ ],
+ "place_codes": {
+  "Bystřec": 16756,
+  "Čenkovice": 19526,
+  "Dolní Heřmanice": 29068,
+  "Horní Heřmanice": 42927,
+  "Jablonné nad Orlicí": 56197,
+  "Jamné nad Orlicí": 56626,
+  "Lubník": 88056,
+  "Orličky": 112224,
+  "Valteřice": 187640,
+  "Výprachtice": 187658
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1719,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1724,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1742,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1752,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1753,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1758,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1760,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

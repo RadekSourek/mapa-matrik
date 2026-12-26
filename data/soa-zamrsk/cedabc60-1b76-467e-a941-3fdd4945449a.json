@@ -11,17 +11,140 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "Z",
+   "year": 1742,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1743,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1743,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1744,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1744,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 20,
    "type": "Z",
    "year": 1745,
    "months": "II",
    "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1745,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1745,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1746,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1747,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1749,
+   "months": "II–III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1758,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1760,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1760,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1760,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1763,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1764,
+   "months": "I",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

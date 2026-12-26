@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "F51EA4EC09B44012BB69DACFB8C16DA2",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=F51EA4EC09B44012BB69DACFB8C16DA2",
+ "signature": "PRO N7",
+ "parish": "Prosek – kostel sv. Václava",
+ "records": {
+  "N": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1780,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1783,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

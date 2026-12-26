@@ -24,6 +24,13 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 86,
    "type": "O",
    "year": 1757,
@@ -106,6 +113,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 144,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 160,
    "type": "O",
    "year": 1781,
@@ -124,6 +138,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

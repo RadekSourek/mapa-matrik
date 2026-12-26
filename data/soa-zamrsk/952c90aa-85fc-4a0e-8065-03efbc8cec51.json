@@ -12,10 +12,24 @@
  },
  "points": [
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1725,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 50,
    "type": "N",
    "year": 1728,
    "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1736,
+   "months": "VIII",
+   "by": "RadekSourek"
   },
   {
    "scan": 254,
@@ -28,6 +42,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 454

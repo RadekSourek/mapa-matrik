@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "12286",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12286",
+ "signature": "Solopysky 17",
+ "parish": "Solopysky",
+ "records": {
+  "Z": "1770–1787"
+ },
+ "scans": 53,
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

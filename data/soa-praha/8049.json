@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "8049",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8049",
+ "signature": "Lošany 02",
+ "parish": "Lošany",
+ "records": {
+  "N": "1755–1782",
+  "O": "1755–1782",
+  "Z": "1755–1782"
+ },
+ "scans": 120,
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1769,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1767,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1762,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

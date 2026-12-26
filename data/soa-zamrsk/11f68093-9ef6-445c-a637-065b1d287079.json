@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "11f68093-9ef6-445c-a637-065b1d287079",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/11f68093-9ef6-445c-a637-065b1d287079",
+ "signature": "64-13",
+ "parish": "Jablonné nad Orlicí",
+ "records": {
+  "Z": "1761–1784"
+ },
+ "scans": 188,
+ "places": [
+  "Bystřec",
+  "Čenkovice",
+  "Jablonné nad Orlicí",
+  "Jamné nad Orlicí",
+  "Lubník",
+  "Orličky",
+  "Valteřice",
+  "Výprachtice"
+ ],
+ "place_codes": {
+  "Bystřec": 16756,
+  "Čenkovice": 19526,
+  "Jablonné nad Orlicí": 56197,
+  "Jamné nad Orlicí": 56626,
+  "Lubník": 88056,
+  "Orličky": 112224,
+  "Valteřice": 187640,
+  "Výprachtice": 187658
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1770,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1772,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

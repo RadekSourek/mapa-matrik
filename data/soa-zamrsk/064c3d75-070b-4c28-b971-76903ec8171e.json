@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "064c3d75-070b-4c28-b971-76903ec8171e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/064c3d75-070b-4c28-b971-76903ec8171e",
+ "signature": "64-1",
+ "parish": "Jablonné nad Orlicí",
+ "records": {
+  "N": "1636–1681",
+  "O": "1636–1681",
+  "Z": "1636–1681"
+ },
+ "scans": 82,
+ "places": [
+  "Jablonné nad Orlicí",
+  "Lubník",
+  "Bystřec",
+  "Jamné nad Orlicí"
+ ],
+ "place_codes": {
+  "Jablonné nad Orlicí": 56197,
+  "Lubník": 88056,
+  "Bystřec": 16756,
+  "Jamné nad Orlicí": 56626
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1636,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1638,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1642,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1644,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1646,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1650,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1654,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1657,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1658,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1661,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1643,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1643,
+   "year_to": 1644,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1645,
+   "year_to": 1646,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1651,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1658,
+   "year_to": 1659,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1660,
+   "year_to": 1661,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1644,
+   "year_to": 1645,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1679,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1681,
+   "months": "I",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

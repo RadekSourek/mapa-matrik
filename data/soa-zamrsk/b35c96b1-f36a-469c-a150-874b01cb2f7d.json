@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "b35c96b1-f36a-469c-a150-874b01cb2f7d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b35c96b1-f36a-469c-a150-874b01cb2f7d",
+ "signature": "549",
+ "parish": "Běstvina",
+ "records": {
+  "N": "1726–1766",
+  "O": "1726–1766",
+  "Z": "1726–1766"
+ },
+ "scans": 248,
+ "places": [
+  "Běstvina",
+  "Čtvrt",
+  "Dolní Počátky",
+  "Drhotín",
+  "Hluboš",
+  "Horní Počátky",
+  "Hradílov",
+  "Javorka",
+  "Kubíkovy Duby",
+  "Lhotka",
+  "Nouzov",
+  "Ostružno",
+  "Rostejn",
+  "Skalka",
+  "Spačice",
+  "Ve Stádlích"
+ ],
+ "place_codes": {
+  "Běstvina": 3247,
+  "Javorka": 123081,
+  "Kubíkovy Duby": 170721,
+  "Rostejn": 3271,
+  "Spačice": 3280
+ },
+ "points": [
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1759,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

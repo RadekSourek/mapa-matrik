@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "6450",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6450",
+ "signature": "Klecany 06",
+ "parish": "Klecany",
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1783",
+  "Z": "1771–1783"
+ },
+ "scans": 27,
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1781,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

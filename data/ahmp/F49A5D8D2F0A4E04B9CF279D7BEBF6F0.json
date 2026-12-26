@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "F49A5D8D2F0A4E04B9CF279D7BEBF6F0",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=F49A5D8D2F0A4E04B9CF279D7BEBF6F0",
+ "signature": "PRO N6O6Z3",
+ "parish": "Prosek – kostel sv. Václava",
+ "records": {
+  "N": "1748–1771",
+  "O": "1748–1771",
+  "Z": "1748–1771"
+ },
+ "scans": 317,
+ "points": [
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1770,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1760,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1750,
+   "months": "IX",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

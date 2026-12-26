@@ -201,6 +201,13 @@
    "by": "schranka"
   },
   {
+   "scan": 47,
+   "type": "O",
+   "year": 1684,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 48,
    "type": "O",
    "year": 1685,
@@ -231,10 +238,24 @@
    "by": "schranka"
   },
   {
+   "scan": 55,
+   "type": "O",
+   "year": 1689,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 56,
    "type": "O",
    "year": 1690,
    "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1690,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 58,
@@ -253,6 +274,13 @@
    "type": "O",
    "year": 1691,
    "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1691,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 61,
@@ -288,6 +316,13 @@
    "year": 1696,
    "page": "124–125",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 68,
@@ -366,6 +401,13 @@
    "type": "O",
    "year": 1704,
    "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1704,
+   "months": "X",
+   "by": "RadekSourek"
   },
   {
    "scan": 81,
@@ -485,6 +527,13 @@
    "by": "schranka"
   },
   {
+   "scan": 145,
+   "type": "N",
+   "year": 1670,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 153,
    "type": "N",
    "year": 1671,
@@ -544,6 +593,13 @@
    "type": "N",
    "year": 1681,
    "by": "schranka"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 229,
@@ -674,6 +730,13 @@
    "by": "schranka"
   },
   {
+   "scan": 306,
+   "type": "N",
+   "year": 1695,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 307,
    "type": "N",
    "year": 1695,
@@ -684,6 +747,13 @@
    "type": "N",
    "year": 1696,
    "by": "schranka"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1696,
+   "months": "VI",
+   "by": "RadekSourek"
   },
   {
    "scan": 312,
@@ -706,6 +776,20 @@
    "months": "V–VII",
    "page": "447–448",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 319,
+   "type": "N",
+   "year": 1698,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1698,
+   "months": "VII",
+   "by": "RadekSourek"
   },
   {
    "scan": 323,
@@ -847,6 +931,13 @@
    "by": "schranka"
   },
   {
+   "scan": 397,
+   "type": "N",
+   "year": 1709,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 398,
    "type": "N",
    "year": 1709,
@@ -872,6 +963,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "RadekSourek",
    "date": "2026-12-26"
   }
  ]

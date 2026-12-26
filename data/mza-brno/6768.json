@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal_id": "6768",
+ "portal": "actapublica",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6768",
+ "parish": "Nížkov",
+ "records": {
+  "N": "1651–1764",
+  "O": "1651–1764",
+  "Z": "1651–1764"
+ },
+ "scans": 368,
+ "signature": "N, O, Z Nížkov 1651–1764, kniha č. 15871",
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1691,
+   "months": "VIII–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1706,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1721,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1724,
+   "months": "IV–X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1745,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1745,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1758,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 306,
+   "type": "O",
+   "year": 1716,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 308,
+   "type": "O",
+   "year": 1718,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1723,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1735,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 339,
+   "type": "O",
+   "year": 1744,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 341,
+   "type": "O",
+   "year": 1745,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1746,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 353,
+   "type": "O",
+   "year": 1756,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

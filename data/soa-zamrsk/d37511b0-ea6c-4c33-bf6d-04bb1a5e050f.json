@@ -28,6 +28,13 @@
    "by": "mikerCZ"
   },
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1779,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 11,
    "type": "N",
    "year": 1781,
@@ -49,12 +56,23 @@
    "months": "X",
    "note": "začátek oddílu, vpravo",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1781,
+   "months": "VIII",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mikerCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

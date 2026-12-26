@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "acec8ee4-8da5-4e52-a759-3c070a437466",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/acec8ee4-8da5-4e52-a759-3c070a437466",
+ "signature": "2340",
+ "parish": "Krásná Hora",
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1784",
+  "Z": "1771–1784"
+ },
+ "scans": 109,
+ "places": [
+  "Bezděkov",
+  "Bratroňov",
+  "Březinka",
+  "Čekánov",
+  "Hlavňov",
+  "Hurtova Lhota",
+  "Chlístov",
+  "Klanečná",
+  "Kojkovice",
+  "Kojkovičky",
+  "Krásná Hora",
+  "Kvasetice",
+  "Květinov",
+  "Michalovice",
+  "Mozolov",
+  "Okrouhlice",
+  "Pelestrov",
+  "Radňov",
+  "Vadín",
+  "Vítonín",
+  "Voli"
+ ],
+ "place_codes": {
+  "Bezděkov": 3557,
+  "Bratroňov": 73440,
+  "Březinka": 123412,
+  "Čekánov": 73458,
+  "Hlavňov": 3565,
+  "Hurtova Lhota": 123447,
+  "Chlístov": 409561,
+  "Klanečná": 123455,
+  "Kojkovičky": 73474,
+  "Krásná Hora": 73482,
+  "Kvasetice": 78255,
+  "Květinov": 78263,
+  "Michalovice": 93971,
+  "Okrouhlice": 109657,
+  "Radňov": 138169,
+  "Vadín": 109673,
+  "Vítonín": 198064
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1771,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

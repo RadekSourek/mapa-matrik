@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "512036f4-16f2-4435-8caf-409ff7c04569",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/512036f4-16f2-4435-8caf-409ff7c04569",
+ "signature": "1126",
+ "parish": "Lanškroun",
+ "records": {
+  "N": "1631–1665",
+  "O": "1631–1665",
+  "Z": "1631–1665"
+ },
+ "scans": 194,
+ "places": [
+  "Albrechtice",
+  "Damníkov",
+  "Dolní Třešňovec",
+  "Helvíkov",
+  "Horní Dobrouč",
+  "Horní Třešňovec",
+  "Květná",
+  "Luková",
+  "Ostrov",
+  "Rudoltice",
+  "Sázava",
+  "Trpík",
+  "Třebovice",
+  "Žichlínek",
+  "Lanškroun"
+ ],
+ "place_codes": {
+  "Albrechtice": 116,
+  "Damníkov": 24686,
+  "Dolní Třešňovec": 79022,
+  "Helvíkov": 388,
+  "Horní Dobrouč": 42773,
+  "Horní Třešňovec": 44482,
+  "Květná": 89010,
+  "Luková": 89028,
+  "Ostrov": 115991,
+  "Rudoltice": 143502,
+  "Sázava": 146226,
+  "Trpík": 24694,
+  "Třebovice": 170461,
+  "Žichlínek": 196916
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1645,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1649,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1651,
+   "months": "I",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

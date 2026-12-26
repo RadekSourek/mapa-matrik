@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "12822",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12822",
+ "signature": "Svojšice 04",
+ "parish": "Svojšice",
+ "records": {
+  "Z": "1733–1801"
+ },
+ "scans": 144,
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1758,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

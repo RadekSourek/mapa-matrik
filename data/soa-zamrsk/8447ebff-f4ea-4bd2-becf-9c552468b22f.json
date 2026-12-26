@@ -51,10 +51,45 @@
    "by": "pe-pan"
   },
   {
+   "scan": 52,
+   "type": "N",
+   "year": 1671,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1676,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1676,
    "by": "pe-pan"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1678,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1681,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1684,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 82,
@@ -62,6 +97,13 @@
    "year": 1685,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1685,
+   "months": "XII",
+   "by": "RadekSourek"
   },
   {
    "scan": 86,
@@ -75,6 +117,13 @@
    "type": "N",
    "year": 1688,
    "by": "pe-pan"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1688,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 96,
@@ -154,6 +203,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-15"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

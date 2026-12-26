@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 35,
+   "type": "Z",
+   "year": 1774,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1782,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 104,
    "type": "Z",
    "year": 1828,
@@ -43,6 +57,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-15"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 198

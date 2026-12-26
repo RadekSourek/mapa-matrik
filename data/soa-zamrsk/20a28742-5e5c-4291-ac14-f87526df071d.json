@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "20a28742-5e5c-4291-ac14-f87526df071d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/20a28742-5e5c-4291-ac14-f87526df071d",
+ "signature": "1976",
+ "parish": "Dolní Dobrouč",
+ "records": {
+  "N": "1765–1784"
+ },
+ "scans": 110,
+ "places": [
+  "Dolní Dobrouč",
+  "Lanšperk"
+ ],
+ "place_codes": {
+  "Dolní Dobrouč": 28916,
+  "Lanšperk": 79031
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1769,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1771,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1771,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1773,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1773,
+   "months": "IX–X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1774,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1776,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1777,
+   "months": "IV–VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1782,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1782,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1783,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1783,
+   "months": "VIII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

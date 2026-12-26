@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "fb92103a-29ff-4545-9b87-b05eb41dec49",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fb92103a-29ff-4545-9b87-b05eb41dec49",
+ "signature": "2552",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "N": "1659–1693",
+  "O": "1659–1693",
+  "Z": "1659–1693"
+ },
+ "scans": 235,
+ "places": [
+  "Hutě Benetické",
+  "Dobrá nad Sázavou",
+  "Dolní Bohušice",
+  "Horní Bohušice",
+  "Broumova Lhota",
+  "Dolní Březinka",
+  "Horní Březinka",
+  "Dolní Dlužiny",
+  "Druhanov",
+  "Horní Dlužiny",
+  "Kunemil",
+  "Lány",
+  "Leštinka",
+  "Lipnička"
+ ],
+ "place_codes": {
+  "Broumova Lhota": 12831,
+  "Dolní Březinka": 28771,
+  "Horní Březinka": 28789,
+  "Dolní Dlužiny": 26719,
+  "Druhanov": 32662,
+  "Horní Dlužiny": 26727,
+  "Kunemil": 146277,
+  "Lány": 82724,
+  "Leštinka": 100188,
+  "Lipnička": 84221
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1663,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1667,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1670,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1675,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1664,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1679,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1683,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1685,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1685,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1686,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1688,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

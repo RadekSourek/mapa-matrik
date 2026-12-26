@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal_id": "6769",
+ "portal": "actapublica",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6769",
+ "parish": "Nížkov",
+ "records": {
+  "N": "1764–1784",
+  "O": "1764–1784",
+  "Z": "1764–1784"
+ },
+ "scans": 152,
+ "signature": "N, O, Z Nížkov 1764–1784, kniha č. 15872",
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1768,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1770,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

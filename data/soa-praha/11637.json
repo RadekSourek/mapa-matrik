@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "11637",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11637",
+ "signature": "Týnec nad Labem 01",
+ "parish": "Týnec nad Labem",
+ "records": {
+  "N": "1673–1703",
+  "O": "1666–1702"
+ },
+ "scans": 121,
+ "points": [
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1692,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1693,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1701,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

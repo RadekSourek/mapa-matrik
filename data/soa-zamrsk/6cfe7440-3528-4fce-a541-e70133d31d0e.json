@@ -1,0 +1,157 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "6cfe7440-3528-4fce-a541-e70133d31d0e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6cfe7440-3528-4fce-a541-e70133d31d0e",
+ "signature": "64-4",
+ "parish": "Jablonné nad Orlicí",
+ "records": {
+  "N": "1726–1766"
+ },
+ "scans": 539,
+ "places": [
+  "Bystřec",
+  "Čenkovice",
+  "Dolní Heřmanice",
+  "Horní Heřmanice",
+  "Jablonné nad Orlicí",
+  "Jamné nad Orlicí",
+  "Lubník",
+  "Orličky",
+  "Valteřice",
+  "Výprachtice"
+ ],
+ "place_codes": {
+  "Bystřec": 16756,
+  "Čenkovice": 19526,
+  "Dolní Heřmanice": 29068,
+  "Horní Heřmanice": 42927,
+  "Jablonné nad Orlicí": 56197,
+  "Jamné nad Orlicí": 56626,
+  "Lubník": 88056,
+  "Orličky": 112224,
+  "Valteřice": 187640,
+  "Výprachtice": 187658
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1728,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1736,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1740,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1741,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1744,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1747,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 302,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 311,
+   "type": "N",
+   "year": 1750,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 319,
+   "type": "N",
+   "year": 1751,
+   "months": "VII–VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1752,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1753,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 345,
+   "type": "N",
+   "year": 1754,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1756,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 447,
+   "type": "N",
+   "year": 1762,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 498,
+   "type": "N",
+   "year": 1765,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

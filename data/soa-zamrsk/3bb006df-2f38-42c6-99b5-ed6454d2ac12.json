@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "3bb006df-2f38-42c6-99b5-ed6454d2ac12",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3bb006df-2f38-42c6-99b5-ed6454d2ac12",
+ "signature": "1983",
+ "parish": "Dolní Dobrouč",
+ "records": {
+  "Z": "1766–1784"
+ },
+ "scans": 43,
+ "places": [
+  "Dolní Dobrouč",
+  "Lanšperk"
+ ],
+ "place_codes": {
+  "Dolní Dobrouč": 28916,
+  "Lanšperk": 79031
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1772,
+   "months": "IV–V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII–XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1773,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1778,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1779,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1779,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

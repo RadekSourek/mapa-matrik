@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "3319F0245ED947D4AFFBD29BB5F35F90",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=3319F0245ED947D4AFFBD29BB5F35F90",
+ "signature": "PRO Z6",
+ "parish": "Prosek – kostel sv. Václava",
+ "records": {
+  "Z": "1771–1784"
+ },
+ "scans": 61,
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1782,
+   "months": "IV",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -13,12 +13,6 @@
  },
  "points": [
   {
-   "scan": 94,
-   "type": "N",
-   "year": 1756,
-   "by": "schranka"
-  },
-  {
    "scan": 7,
    "type": "N",
    "year": 1744,
@@ -33,11 +27,24 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 94,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
    "scan": 95,
    "type": "N",
    "year": 1757,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -48,6 +55,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 339

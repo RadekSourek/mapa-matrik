@@ -20,11 +20,39 @@
  "language": "čeština",
  "points": [
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1773,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 31,
    "type": "O",
    "year": 1773,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1777,
+   "months": "I–II",
+   "by": "RadekSourek"
   },
   {
    "scan": 43,
@@ -179,6 +207,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-22"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

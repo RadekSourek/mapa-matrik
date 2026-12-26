@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "00f6ab7d-b1f9-420a-b1a7-a625246f499b",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/00f6ab7d-b1f9-420a-b1a7-a625246f499b",
+ "signature": "64-9",
+ "parish": "Jablonné nad Orlicí",
+ "records": {
+  "O": "1717–1765"
+ },
+ "scans": 327,
+ "places": [
+  "Bystřec",
+  "Čenkovice",
+  "Dolní Heřmanice",
+  "Horní Heřmanice",
+  "Jablonné nad Orlicí",
+  "Jamné nad Orlicí",
+  "Lubník",
+  "Orličky",
+  "Valteřice",
+  "Výprachtice"
+ ],
+ "place_codes": {
+  "Bystřec": 16756,
+  "Čenkovice": 19526,
+  "Dolní Heřmanice": 29068,
+  "Horní Heřmanice": 42927,
+  "Jablonné nad Orlicí": 56197,
+  "Jamné nad Orlicí": 56626,
+  "Lubník": 88056,
+  "Orličky": 112224,
+  "Valteřice": 187640,
+  "Výprachtice": 187658
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1724,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1725,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1730,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1734,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1740,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1741,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1746,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 215,
+   "type": "O",
+   "year": 1747,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1752,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 307,
+   "type": "O",
+   "year": 1763,
+   "months": "VII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

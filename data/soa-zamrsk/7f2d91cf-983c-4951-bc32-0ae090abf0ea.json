@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "7f2d91cf-983c-4951-bc32-0ae090abf0ea",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7f2d91cf-983c-4951-bc32-0ae090abf0ea",
+ "signature": "109-14",
+ "parish": "Nekoř",
+ "records": {
+  "Z": "1754–1772"
+ },
+ "scans": 93,
+ "places": [
+  "Bořitov",
+  "Bredůvka",
+  "Nekoř",
+  "Sobkovice",
+  "Studené",
+  "Údolí",
+  "České Petrovice",
+  "Celné",
+  "Stanovník",
+  "Těchonín",
+  "Vlčkovice"
+ ],
+ "place_codes": {
+  "Bořitov": 158232,
+  "Bredůvka": 102725,
+  "Nekoř": 102733,
+  "Sobkovice": 152030,
+  "Studené": 158241,
+  "Údolí": 102741,
+  "České Petrovice": 22705,
+  "Celné": 165476,
+  "Stanovník": 165484,
+  "Těchonín": 165492,
+  "Vlčkovice": 183857
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1759,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1766,
+   "months": "XII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

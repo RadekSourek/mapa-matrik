@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "80a937c7-2a47-4f99-ae47-8bbbb74adea3",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/80a937c7-2a47-4f99-ae47-8bbbb74adea3",
+ "signature": "55-10",
+ "parish": "Chlumec nad Cidlinou",
+ "records": {
+  "O": "1775–1800"
+ },
+ "scans": 172,
+ "places": [
+  "Chlumec nad Cidlinou",
+  "Kladruby",
+  "Kosice",
+  "Levín",
+  "Lučice",
+  "Mlékosrby",
+  "Nepolisy",
+  "Nové Město",
+  "Olešnice",
+  "Pamětník",
+  "Písek",
+  "Stará"
+ ],
+ "place_codes": {
+  "Kladruby": 51811,
+  "Kosice": 69833,
+  "Levín": 110345,
+  "Lučice": 88293,
+  "Mlékosrby": 97314,
+  "Nepolisy": 103390,
+  "Nové Město": 106399,
+  "Olešnice": 110353,
+  "Pamětník": 117536,
+  "Písek": 120910
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

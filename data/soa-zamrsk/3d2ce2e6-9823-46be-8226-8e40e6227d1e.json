@@ -19,11 +19,32 @@
    "by": "bammalus"
   },
   {
+   "scan": 12,
+   "type": "O",
+   "year": 1746,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1753,
    "months": "VI",
    "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1756,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 76,
@@ -45,10 +66,24 @@
    "by": "vmachek"
   },
   {
+   "scan": 111,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 130,
    "type": "Z",
    "year": 1753,
    "by": "vmachek"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1756,
+   "months": "VI",
+   "by": "RadekSourek"
   },
   {
    "scan": 178,
@@ -87,6 +122,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

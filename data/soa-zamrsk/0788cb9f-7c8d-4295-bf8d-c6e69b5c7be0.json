@@ -26,6 +26,20 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 18,
+   "type": "O",
+   "year": 1765,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1765,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1769,
@@ -33,11 +47,25 @@
    "by": "schranka"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1769,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1769,
    "months": "X",
    "by": "bammalus"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1770,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 38,
@@ -58,6 +86,13 @@
    "year": 1773,
    "months": "V",
    "by": "bammalus"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "by": "RadekSourek"
   },
   {
    "scan": 44,
@@ -134,6 +169,13 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 73,
+   "type": "O",
+   "year": 1781,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 86,
    "type": "Z",
    "year": 1759,
@@ -145,6 +187,13 @@
    "year": 1759,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1759,
+   "months": "VIII",
+   "by": "RadekSourek"
   },
   {
    "scan": 94,
@@ -160,10 +209,31 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 105,
+   "type": "Z",
+   "year": 1762,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1762,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 127,
    "type": "Z",
    "year": 1765,
    "by": "vmachek"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1765,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 130,
@@ -185,6 +255,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 143,
+   "type": "Z",
+   "year": 1769,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1773,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 177,
    "type": "Z",
    "page": "182–183",
@@ -198,10 +282,59 @@
    "by": "matriky-index"
   },
   {
+   "scan": 182,
+   "type": "Z",
+   "year": 1776,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1777,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 195,
    "type": "Z",
    "page": "218–219",
    "by": "vmachek"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1778,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1778,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1779,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1780,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1782,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 236,
@@ -216,6 +349,13 @@
    "year": 1783,
    "months": "IV",
    "by": "bammalus"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1784,
+   "months": "XII",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -254,6 +394,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

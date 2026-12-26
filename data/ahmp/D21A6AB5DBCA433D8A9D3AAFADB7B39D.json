@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal_id": "D21A6AB5DBCA433D8A9D3AAFADB7B39D",
+ "portal": "pragapublica",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=D21A6AB5DBCA433D8A9D3AAFADB7B39D",
+ "signature": "PRO N2O2",
+ "parish": "Prosek – kostel sv. Václava (s filiálkou sv. Jana Křtitele v Dolních Chabrech)",
+ "records": {
+  "N": "1683–1720",
+  "O": "1683–1720"
+ },
+ "scans": 174,
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1702,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1685,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

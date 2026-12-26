@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "12966",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12966",
+ "signature": "Týnec nad Labem 24",
+ "parish": "Týnec nad Labem",
+ "records": {
+  "Z": "1746–1784"
+ },
+ "scans": 216,
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1750,
+   "months": "VII–VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1757,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1762,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1768,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1773,
+   "months": "VII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

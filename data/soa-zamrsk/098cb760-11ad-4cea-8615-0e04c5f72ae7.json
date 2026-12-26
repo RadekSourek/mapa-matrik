@@ -11,11 +11,46 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1752,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1753,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1756,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1756,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1757,
    "months": "II",
    "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1759,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 51,
@@ -25,10 +60,38 @@
    "by": "schranka"
   },
   {
+   "scan": 52,
+   "type": "O",
+   "year": 1760,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 55,
    "type": "O",
    "year": 1760,
    "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1761,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1763,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "by": "RadekSourek"
   },
   {
    "scan": 73,
@@ -38,11 +101,60 @@
    "by": "upoutnika"
   },
   {
+   "scan": 76,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 97,
    "type": "O",
    "year": 1770,
    "page": "fol. 92",
    "by": "upoutnika"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1773,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1779,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -57,6 +169,10 @@
   {
    "by": "upoutnika",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "district": "Trutnov",

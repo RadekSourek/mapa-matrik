@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 39,
+   "type": "O",
+   "year": 1778,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 44,
    "type": "O",
    "year": 1782,
@@ -22,6 +29,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

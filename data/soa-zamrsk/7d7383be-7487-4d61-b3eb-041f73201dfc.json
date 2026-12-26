@@ -17,6 +17,13 @@
    "by": "bchts"
   },
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1760,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 23,
    "type": "N",
    "year": 1761,
@@ -116,6 +123,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "9436",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9436",
+ "signature": "Nebovidy 03",
+ "parish": "Nebovidy",
+ "records": {
+  "N": "1735–1758",
+  "O": "1735–1758",
+  "Z": "1735–1758"
+ },
+ "scans": 415,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1735,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

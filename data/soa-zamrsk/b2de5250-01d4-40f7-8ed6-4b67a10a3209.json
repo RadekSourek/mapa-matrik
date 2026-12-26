@@ -99,6 +99,20 @@
    "by": "vmachek"
   },
   {
+   "scan": 49,
+   "type": "N",
+   "year": 1672,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1666,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 129,
    "type": "O",
    "year": 1676,
@@ -198,6 +212,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

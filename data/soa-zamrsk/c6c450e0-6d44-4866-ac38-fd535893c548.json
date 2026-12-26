@@ -14,11 +14,32 @@
  "scans": 454,
  "points": [
   {
+   "scan": 53,
+   "type": "N",
+   "year": 1749,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1750,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 62,
    "type": "N",
    "year": 1751,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1751,
+   "months": "XI",
+   "by": "RadekSourek"
   },
   {
    "scan": 75,
@@ -28,6 +49,41 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1753,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1757,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1751,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1754,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 263,
    "type": "O",
    "year": 1758,
@@ -35,11 +91,74 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 277,
+   "type": "O",
+   "year": 1759,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 315,
+   "type": "O",
+   "year": 1766,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 318,
+   "type": "O",
+   "year": 1766,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 319,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1747,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1749,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1750,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1753,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 404,
    "type": "Z",
    "year": 1758,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 413,
+   "type": "Z",
+   "year": 1759,
+   "months": "V",
+   "by": "RadekSourek"
   }
  ],
  "notes": [
@@ -49,6 +168,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

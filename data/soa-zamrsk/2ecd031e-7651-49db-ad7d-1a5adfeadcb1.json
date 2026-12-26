@@ -11,11 +11,46 @@
  },
  "points": [
   {
+   "scan": 42,
+   "type": "N",
+   "year": 1657,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1658,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 68,
    "type": "N",
    "year": 1659,
    "months": "VII",
    "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1659,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1661,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1662,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 105,
@@ -25,11 +60,60 @@
    "by": "schranka"
   },
   {
+   "scan": 117,
+   "type": "N",
+   "year": 1664,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1653,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 136,
    "type": "O",
    "year": 1659,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1663,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1658,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1665,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1666,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1668,
+   "months": "V",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -40,6 +124,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

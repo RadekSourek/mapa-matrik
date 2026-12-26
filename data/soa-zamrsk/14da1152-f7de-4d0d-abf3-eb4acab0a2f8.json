@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1730,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 104,
    "type": "N",
    "year": 1739,
@@ -23,16 +30,58 @@
    "by": "vmachek"
   },
   {
+   "scan": 118,
+   "type": "N",
+   "year": 1741,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1744,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 153,
    "type": "N",
    "year": 1744,
    "by": "vmachek"
   },
   {
+   "scan": 154,
+   "type": "N",
+   "year": 1744,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 157,
    "type": "N",
    "year": 1744,
    "by": "schranka"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1745,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1745,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 167,
@@ -68,6 +117,13 @@
    "by": "bammalus"
   },
   {
+   "scan": 190,
+   "type": "N",
+   "year": 1749,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 196,
    "type": "N",
    "year": 1749,
@@ -86,6 +142,13 @@
    "type": "N",
    "year": 1750,
    "by": "vmachek"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 203,
@@ -171,6 +234,13 @@
    "by": "schranka"
   },
   {
+   "scan": 312,
+   "type": "N",
+   "year": 1758,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 313,
    "type": "N",
    "year": 1759,
@@ -208,11 +278,25 @@
    "by": "schranka"
   },
   {
+   "scan": 338,
+   "type": "N",
+   "year": 1761,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 362,
    "type": "N",
    "year": 1763,
    "months": "VII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1763,
+   "months": "X",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -247,6 +331,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

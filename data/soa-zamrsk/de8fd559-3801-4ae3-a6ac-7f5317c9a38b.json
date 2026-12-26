@@ -50,6 +50,13 @@
    "by": "bchts"
   },
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1733,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1736,
@@ -126,6 +133,13 @@
    "year": 1756,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1756,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 96,
@@ -243,6 +257,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 274,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 279,
    "type": "N",
    "year": 1753,
@@ -293,12 +314,23 @@
    "year": 1744,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1756,
+   "months": "X",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

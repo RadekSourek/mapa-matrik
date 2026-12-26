@@ -172,6 +172,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1782,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1782,
@@ -204,6 +211,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-16"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

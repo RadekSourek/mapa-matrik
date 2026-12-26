@@ -51,12 +51,79 @@
    "year": 1683,
    "year_to": 1684,
    "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1693,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1697,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1698,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1701,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1705,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1711,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1689,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1711,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1714,
+   "months": "IV",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-13"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }
