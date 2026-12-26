@@ -17,6 +17,13 @@
    "by": "schranka"
   },
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1717,
+   "months": "III–IV",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 11,
    "type": "N",
    "year": 1717,
@@ -24,6 +31,34 @@
    "months": "XI–II",
    "page": "fol. 5",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1718,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1719,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1719,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1720,
+   "months": "V",
+   "by": "RadekSourek"
   },
   {
    "scan": 27,
@@ -1225,6 +1260,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "RadekSourek",
    "date": "2026-12-26"
   }
  ]

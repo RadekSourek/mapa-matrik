@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "a9412f89-ed43-4d53-8da7-853a1bd13edb",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a9412f89-ed43-4d53-8da7-853a1bd13edb",
+ "signature": "94-3",
+ "parish": "Konecchlumí",
+ "places": [
+  "Kamenice",
+  "Kovač",
+  "Konecchlumí",
+  "Lužany",
+  "Pustá Proseč",
+  "Řeheč",
+  "Úlibice",
+  "Třtěnice",
+  "Vojice"
+ ],
+ "place_codes": {
+  "Kamenice": 68993,
+  "Kovač": 69019,
+  "Konecchlumí": 69001,
+  "Lužany": 89231,
+  "Pustá Proseč": 176559,
+  "Řeheč": 174157,
+  "Úlibice": 174165,
+  "Třtěnice": 171140,
+  "Vojice": 123676
+ },
+ "records": {
+  "N": "1770–1786",
+  "Z": "1770–1786"
+ },
+ "scans": 162,
+ "points": [
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1778,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

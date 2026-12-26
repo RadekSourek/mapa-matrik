@@ -12,6 +12,13 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1744,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 22,
    "type": "N",
    "year": 1747,
@@ -22,6 +29,13 @@
    "type": "N",
    "year": 1752,
    "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1758,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 134,
@@ -51,6 +65,13 @@
    "by": "schranka"
   },
   {
+   "scan": 190,
+   "type": "N",
+   "year": 1769,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 284,
    "type": "N",
    "year": 1780,
@@ -77,6 +98,13 @@
    "by": "schranka"
   },
   {
+   "scan": 314,
+   "type": "O",
+   "year": 1753,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 316,
    "type": "O",
    "year": 1754,
@@ -90,6 +118,13 @@
    "year": 1763,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 351,
+   "type": "O",
+   "year": 1764,
+   "months": "VI",
+   "by": "RadekSourek"
   },
   {
    "scan": 352,
@@ -118,6 +153,10 @@
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5af28a70-a3f0-4e59-a581-eb81d9388ef9",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5af28a70-a3f0-4e59-a581-eb81d9388ef9",
+ "signature": "4874",
+ "parish": "Horní Branná",
+ "places": [
+  "Horní Branná",
+  "Valteřice",
+  "Dolní Branná",
+  "Benecko",
+  "Mrklov",
+  "Rychlov",
+  "Štěpanice",
+  "Žalý",
+  "Bratrouchov",
+  "Jablonec nad Jizerou"
+ ],
+ "place_codes": {
+  "Horní Branná": 42587,
+  "Valteřice": 176664,
+  "Benecko": 2135,
+  "Mrklov": 2160,
+  "Rychlov": 2178,
+  "Žalý": 410829,
+  "Bratrouchov": 9636,
+  "Jablonec nad Jizerou": 55921
+ },
+ "records": {
+  "N": "1648–1658",
+  "O": "1648–1658"
+ },
+ "scans": 87,
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1651,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1655,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1655,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1656,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1656,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1658,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1658,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

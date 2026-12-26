@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "e857b1b4-819c-4ce5-9892-cd4cf3cdd4ad",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e857b1b4-819c-4ce5-9892-cd4cf3cdd4ad",
+ "signature": "24-1",
+ "parish": "Deštné v Orlických horách",
+ "places": [
+  "Deštné v Orlických horách",
+  "Jedlová v Orlických horách",
+  "Mnichová"
+ ],
+ "place_codes": {
+  "Deštné v Orlických horách": 410683
+ },
+ "records": {
+  "N": "1660–1693",
+  "O": "1660–1693"
+ },
+ "scans": 112,
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1683,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

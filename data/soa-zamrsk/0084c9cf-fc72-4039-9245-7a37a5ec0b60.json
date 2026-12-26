@@ -15,12 +15,23 @@
    "type": "Z",
    "year": 1763,
    "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1781,
+   "months": "X",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 204,

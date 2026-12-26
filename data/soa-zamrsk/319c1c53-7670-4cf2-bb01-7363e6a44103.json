@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "319c1c53-7670-4cf2-bb01-7363e6a44103",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/319c1c53-7670-4cf2-bb01-7363e6a44103",
+ "signature": "5135",
+ "parish": "Roprachtice",
+ "places": [
+  "Helkovice",
+  "Přívlaka",
+  "Roprachtice",
+  "Škodějov"
+ ],
+ "place_codes": {
+  "Helkovice": 38237,
+  "Roprachtice": 141178,
+  "Škodějov": 162698
+ },
+ "records": {
+  "N": "1775–1785"
+ },
+ "scans": 81,
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1782,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

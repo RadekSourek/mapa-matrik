@@ -581,11 +581,25 @@
    "by": "patekova"
   },
   {
+   "scan": 232,
+   "type": "N",
+   "year": 1697,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 233,
    "type": "N",
    "year": 1697,
    "months": "IX",
    "by": "patekova"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1699,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 246,
@@ -595,11 +609,25 @@
    "by": "patekova"
   },
   {
+   "scan": 255,
+   "type": "N",
+   "year": 1702,
+   "months": "VI–VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 266,
    "type": "N",
    "year": 1705,
    "months": "XI",
    "by": "patekova"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1706,
+   "months": "VI",
+   "by": "RadekSourek"
   },
   {
    "scan": 293,
@@ -621,6 +649,27 @@
    "year": 1719,
    "months": "IV",
    "by": "patekova"
+  },
+  {
+   "scan": 352,
+   "type": "N",
+   "year": 1729,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 361,
+   "type": "N",
+   "year": 1730,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 365,
+   "type": "N",
+   "year": 1731,
+   "months": "I",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -631,6 +680,10 @@
   {
    "by": "patekova",
    "date": "2026-12-22"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

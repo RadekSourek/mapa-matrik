@@ -55,6 +55,13 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1773,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 100,
    "type": "N",
    "year": 1775,
@@ -71,12 +78,30 @@
    "type": "O",
    "year": 1777,
    "by": "schranka"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1768,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1769,
+   "months": "XI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 211

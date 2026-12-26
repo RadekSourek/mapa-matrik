@@ -11,6 +11,34 @@
  },
  "points": [
   {
+   "scan": 146,
+   "type": "N",
+   "year": 1753,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1767,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1767,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 354,
+   "type": "N",
+   "year": 1769,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 454,
    "type": "N",
    "year": 1779,
@@ -29,6 +57,10 @@
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 512,
@@ -54,5 +86,22 @@
   "Tikov",
   "Tuhaň",
   "Želechy"
- ]
+ ],
+ "place_codes": {
+  "Bezděčín": 157210,
+  "Černá": 143791,
+  "Chlum": 86738,
+  "Košov": 86746,
+  "Kotelsko": 180548,
+  "Lomnice nad Popelkou": 86754,
+  "Morcinov": 86762,
+  "Nové Dvory": 86771,
+  "Ploužnice": 86789,
+  "Rváčov": 143804,
+  "Skuhrov": 143812,
+  "Stružinec": 157236,
+  "Tikov": 410900,
+  "Tuhaň": 157244,
+  "Želechy": 86797
+ }
 }

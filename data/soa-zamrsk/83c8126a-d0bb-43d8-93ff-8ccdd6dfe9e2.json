@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "83c8126a-d0bb-43d8-93ff-8ccdd6dfe9e2",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/83c8126a-d0bb-43d8-93ff-8ccdd6dfe9e2",
+ "signature": "1025",
+ "parish": "Seč",
+ "places": [
+  "Kraskov",
+  "Oheb",
+  "Pila",
+  "Seč",
+  "U Cihelny",
+  "Ústupky",
+  "Žďárec u Seče"
+ ],
+ "place_codes": {
+  "Kraskov": 73245,
+  "Seč": 146463,
+  "Ústupky": 146471,
+  "Žďárec u Seče": 195499
+ },
+ "records": {
+  "N": "1765–1802",
+  "O": "1765–1802",
+  "Z": "1765–1802"
+ },
+ "scans": 181,
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1777,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1783,
+   "months": "X–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1767,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1768,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1781,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1783,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1769,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1775,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1782,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

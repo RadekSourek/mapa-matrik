@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "77053c45-1464-45f9-985f-95c5a0312939",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/77053c45-1464-45f9-985f-95c5a0312939",
+ "signature": "5016",
+ "parish": "Loukov",
+ "places": [
+  "Dolní Sytová",
+  "Háje nad Jizerou",
+  "Loukov",
+  "Rybnice"
+ ],
+ "place_codes": {
+  "Dolní Sytová": 36617,
+  "Háje nad Jizerou": 36625,
+  "Loukov": 36633,
+  "Rybnice": 36641
+ },
+ "records": {
+  "N": "1695–1754",
+  "O": "1695–1754",
+  "Z": "1695–1754"
+ },
+ "scans": 101,
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1724,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1729,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1735,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1737,
+   "months": "XII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

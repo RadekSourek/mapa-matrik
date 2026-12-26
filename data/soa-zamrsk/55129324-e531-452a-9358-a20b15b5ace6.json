@@ -32,6 +32,13 @@
    "by": "mpeterka"
   },
   {
+   "scan": 127,
+   "type": "N",
+   "year": 1741,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 147,
    "type": "N",
    "year": 1744,
@@ -44,6 +51,13 @@
    "year": 1746,
    "months": "II",
    "by": "mpeterka"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1747,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 160,
@@ -145,6 +159,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 301,
@@ -165,5 +183,23 @@
   "Štěpanice",
   "Úbislavice",
   "Zboží"
- ]
+ ],
+ "place_codes": {
+  "Nová Paka": 410276,
+  "Štikov": 163767,
+  "Vidochov": 181731,
+  "Vrchovina": 186511,
+  "Choteč": 97217,
+  "Valdov": 176567,
+  "Brdo": 9792,
+  "Krsmol": 9806,
+  "Roškopov": 141461,
+  "Stará Paka": 153826,
+  "Ústí": 141470,
+  "Česká Proseč": 172464,
+  "Chloumek": 172481,
+  "Štěpanice": 172502,
+  "Úbislavice": 172511,
+  "Zboží": 172529
+ }
 }

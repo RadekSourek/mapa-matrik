@@ -58,6 +58,27 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1723,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1726,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1727,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 140,
    "type": "N",
    "year": 1733,
@@ -404,6 +425,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 348,
+   "type": "O",
+   "year": 1728,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 350,
    "type": "O",
    "year": 1729,
@@ -476,6 +504,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 393,
+   "type": "O",
+   "year": 1747,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 397,
    "type": "O",
    "year": 1748,
@@ -495,6 +530,13 @@
    "year": 1750,
    "months": "VI–XI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 406,
+   "type": "O",
+   "year": 1752,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 411,
@@ -595,6 +637,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 505,
+   "type": "Z",
+   "year": 1739,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 519,
    "type": "Z",
    "year": 1742,
@@ -642,6 +691,13 @@
    "year": 1745,
    "months": "II–VII",
    "by": "ochaloup"
+  },
+  {
+   "scan": 530,
+   "type": "Z",
+   "year": 1745,
+   "months": "X",
+   "by": "RadekSourek"
   },
   {
    "scan": 568,
@@ -739,6 +795,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

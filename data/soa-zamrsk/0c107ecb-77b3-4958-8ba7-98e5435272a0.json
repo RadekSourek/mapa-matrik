@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "0c107ecb-77b3-4958-8ba7-98e5435272a0",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0c107ecb-77b3-4958-8ba7-98e5435272a0",
+ "signature": "126",
+ "parish": "Ronov nad Doubravou",
+ "places": [
+  "Biskupice",
+  "Kněžice",
+  "Lhůty",
+  "Mladotice",
+  "Ronov nad Doubravou",
+  "Třemošnice",
+  "Závratec",
+  "Žlebské Chvalovice",
+  "Jetonice",
+  "Míčov",
+  "Peklo",
+  "Podhradí",
+  "Rudov",
+  "Skoranov",
+  "Zbyslavec"
+ ],
+ "place_codes": {
+  "Biskupice": 141135,
+  "Kněžice": 66974,
+  "Lhůty": 191345,
+  "Mladotice": 97179,
+  "Ronov nad Doubravou": 141143,
+  "Třemošnice": 170739,
+  "Závratec": 191353,
+  "Žlebské Chvalovice": 197611,
+  "Jetonice": 93874,
+  "Míčov": 93882,
+  "Podhradí": 154954,
+  "Rudov": 93891,
+  "Skoranov": 154962,
+  "Zbyslavec": 93912
+ },
+ "records": {
+  "N": "1693–1721",
+  "O": "1693–1721",
+  "Z": "1693–1721"
+ },
+ "scans": 240,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1696,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1706,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1707,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1708,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1712,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1701,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1704,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1716,
+   "months": "VII–XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1719,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1713,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1721,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

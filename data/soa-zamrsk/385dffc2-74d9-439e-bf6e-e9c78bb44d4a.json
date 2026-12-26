@@ -65,11 +65,39 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1683,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1683,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1683,
    "months": "IX",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1684,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1684,
+   "months": "V",
+   "by": "RadekSourek"
   },
   {
    "scan": 85,
@@ -79,6 +107,34 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 98,
+   "type": "N",
+   "year": 1686,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1686,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1687,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1687,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 120,
    "type": "N",
    "year": 1688,
@@ -86,11 +142,46 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 124,
+   "type": "N",
+   "year": 1689,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1690,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1690,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1690,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 161,
    "year": 1693,
    "months": "I–II",
    "type": "N",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1693,
+   "months": "VII",
+   "by": "RadekSourek"
   },
   {
    "scan": 169,
@@ -293,6 +384,13 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 278,
+   "type": "N",
+   "year": 1705,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 280,
    "type": "N",
    "year": 1705,
@@ -321,6 +419,13 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 319,
+   "type": "N",
+   "year": 1711,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 324,
    "type": "N",
    "year": 1712,
@@ -335,6 +440,41 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 327,
+   "type": "N",
+   "year": 1713,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1715,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 352,
+   "type": "N",
+   "year": 1717,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 362,
+   "type": "N",
+   "year": 1719,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1719,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 370,
    "type": "N",
    "year": 1720,
@@ -342,11 +482,60 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 372,
+   "type": "N",
+   "year": 1720,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 384,
+   "type": "N",
+   "year": 1722,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 392,
+   "type": "N",
+   "year": 1723,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 401,
+   "type": "N",
+   "year": 1724,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 414,
+   "type": "N",
+   "year": 1726,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 435,
+   "type": "N",
+   "year": 1730,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 436,
    "type": "N",
    "year": 1730,
    "months": "V",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 453,
+   "type": "N",
+   "year": 1732,
+   "months": "IV–V",
+   "by": "RadekSourek"
   },
   {
    "scan": 456,
@@ -368,6 +557,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

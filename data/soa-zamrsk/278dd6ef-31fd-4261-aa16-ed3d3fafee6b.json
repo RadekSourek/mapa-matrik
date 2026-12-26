@@ -13,6 +13,41 @@
  },
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1682,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1684,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1713,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1714,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1714,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 125,
    "type": "O",
    "year": 1715,
@@ -20,17 +55,56 @@
    "by": "mpeterka"
   },
   {
+   "scan": 192,
+   "type": "O",
+   "year": 1721,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1727,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1725,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1731,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 330,
    "type": "N",
    "year": 1734,
    "months": "I",
    "by": "mpeterka"
+  },
+  {
+   "scan": 442,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 450,
@@ -48,5 +122,15 @@
   "Žďár u Kumburku",
   "filiální obvod Libštát",
   "Čer"
- ]
+ ],
+ "place_codes": {
+  "Bystrá nad Jizerou": 16632,
+  "Čikvásky": 70921,
+  "Košťálov": 70939,
+  "Libštát": 83500,
+  "Svojek": 161152,
+  "Valdice": 70955,
+  "Syřenov": 161853,
+  "Žďár u Kumburku": 161870
+ }
 }

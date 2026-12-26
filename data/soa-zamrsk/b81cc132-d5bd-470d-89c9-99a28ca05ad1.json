@@ -72,6 +72,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 208,
+   "type": "N",
+   "year": 1766,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 212,
    "type": "N",
    "year": 1767,
@@ -138,6 +145,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 360,
+   "type": "Z",
+   "year": 1745,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 430,
    "type": "Z",
    "year": 1769,
@@ -169,6 +183,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

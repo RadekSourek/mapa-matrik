@@ -47,10 +47,24 @@
  },
  "points": [
   {
+   "scan": 79,
+   "type": "N",
+   "year": 1773,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 166,
    "type": "N",
    "year": 1776,
    "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1778,
+   "months": "VII",
    "by": "RadekSourek"
   }
  ],

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "2299b7e8-6d6c-4900-a07d-c1fb816eeebe",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2299b7e8-6d6c-4900-a07d-c1fb816eeebe",
+ "signature": "616",
+ "parish": "Heřmaň",
+ "places": [
+  "Čečkovice",
+  "Dolní Lhotka",
+  "Heřmaň",
+  "Hoješín",
+  "Horní Lhotka",
+  "Hůrka",
+  "Chuchel",
+  "Jeřišno",
+  "Klokočov",
+  "Leškova Hůrka",
+  "Maleč",
+  "Podhořice",
+  "Přísečno",
+  "Pukšice",
+  "Rušinov",
+  "Vestec",
+  "Vestecká Lhotka",
+  "Víska",
+  "Vratkov"
+ ],
+ "place_codes": {
+  "Čečkovice": 58530,
+  "Dolní Lhotka": 90611,
+  "Heřmaň": 409511,
+  "Hoješín": 40657,
+  "Horní Lhotka": 90620,
+  "Chuchel": 58548,
+  "Jeřišno": 58556,
+  "Klokočov": 66478,
+  "Maleč": 90654,
+  "Podhořice": 58564,
+  "Přísečno": 300578,
+  "Pukšice": 172758,
+  "Rušinov": 143707,
+  "Vestecká Lhotka": 58572,
+  "Víska": 105864,
+  "Vratkov": 409588
+ },
+ "records": {
+  "N": "1689–1713",
+  "O": "1689–1713",
+  "Z": "1689–1713"
+ },
+ "scans": 113,
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1698,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1697,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

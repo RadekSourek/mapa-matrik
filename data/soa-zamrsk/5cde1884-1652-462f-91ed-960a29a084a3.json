@@ -143,6 +143,20 @@
    "by": "ochaloup"
   },
   {
+   "scan": 52,
+   "type": "N",
+   "year": 1766,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 62,
    "type": "N",
    "year": 1767,
@@ -163,6 +177,13 @@
    "months": "I",
    "note": "konec křtů",
    "by": "ochaloup"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1765,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 156,
@@ -202,6 +223,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

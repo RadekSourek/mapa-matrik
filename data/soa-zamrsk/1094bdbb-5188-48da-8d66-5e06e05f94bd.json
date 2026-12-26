@@ -26,6 +26,13 @@
  },
  "points": [
   {
+   "scan": 119,
+   "type": "O",
+   "year": 1755,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 150,
    "type": "O",
    "year": 1774,
@@ -40,12 +47,65 @@
    "months": "XI",
    "page": "fol. 39",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1760,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1764,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1765,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1765,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1769,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1769,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1773,
+   "months": "VI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

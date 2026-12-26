@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "957906ed-5078-4493-a947-ff6ab294a398",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/957906ed-5078-4493-a947-ff6ab294a398",
+ "signature": "5310",
+ "parish": "Vysoké nad Jizerou",
+ "places": [
+  "Blansko",
+  "Havírna",
+  "Makov",
+  "Paseky nad Jizerou",
+  "Sklenařice",
+  "Stanový",
+  "Stará Ves",
+  "Horní Tříč",
+  "Dolní Tříč",
+  "Vysoké nad Jizerou",
+  "Helkovice",
+  "Jilem",
+  "Příkrý",
+  "Přívlaka",
+  "Roprachtice",
+  "Škodějov"
+ ],
+ "place_codes": {
+  "Blansko": 415090,
+  "Paseky nad Jizerou": 118206,
+  "Sklenařice": 148237,
+  "Stará Ves": 153907,
+  "Horní Tříč": 170879,
+  "Dolní Tříč": 198803,
+  "Vysoké nad Jizerou": 188301,
+  "Helkovice": 38237,
+  "Příkrý": 136034,
+  "Roprachtice": 141178,
+  "Škodějov": 162698
+ },
+ "records": {
+  "O": "1745–1770",
+  "Z": "1745–1770"
+ },
+ "scans": 206,
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1747,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1747,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1762,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

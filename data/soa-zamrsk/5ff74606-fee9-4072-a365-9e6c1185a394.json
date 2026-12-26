@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "5ff74606-fee9-4072-a365-9e6c1185a394",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5ff74606-fee9-4072-a365-9e6c1185a394",
+ "signature": "2519",
+ "parish": "Ledeč nad Sázavou",
+ "places": [
+  "Bohumilice",
+  "Bilantova Lhota",
+  "Dobrovítova Lhota",
+  "Habrek",
+  "Hamry",
+  "Hradec",
+  "Kamenná Lhota",
+  "Kouty",
+  "Kozlov",
+  "Kožlí",
+  "Ledeč nad Sázavou",
+  "Leština",
+  "Mstislavice",
+  "Obrvaň",
+  "Olešná",
+  "Ostrov",
+  "Pavlov",
+  "Podol",
+  "Sačany",
+  "Sechov",
+  "Souboř",
+  "Sychrov",
+  "Veliká"
+ ],
+ "place_codes": {
+  "Bohumilice": 72079,
+  "Bilantova Lhota": 168777,
+  "Dobrovítova Lhota": 168785,
+  "Habrek": 36366,
+  "Hamry": 46787,
+  "Hradec": 46795,
+  "Kamenná Lhota": 62812,
+  "Kouty": 6947,
+  "Kozlov": 71668,
+  "Kožlí": 72087,
+  "Ledeč nad Sázavou": 409537,
+  "Leština": 71676,
+  "Mstislavice": 6955,
+  "Obrvaň": 36374,
+  "Olešná": 71684,
+  "Ostrov": 46809,
+  "Pavlov": 118371,
+  "Sechov": 72095,
+  "Souboř": 36382,
+  "Sychrov": 186007,
+  "Veliká": 6963
+ },
+ "records": {
+  "N": "1759–1782"
+ },
+ "scans": 424,
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1762,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1764,
+   "months": "XII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

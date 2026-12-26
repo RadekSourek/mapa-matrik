@@ -12,6 +12,13 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1716,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 27,
    "type": "O",
    "year": 1730,
@@ -38,6 +45,20 @@
    "by": "schranka"
   },
   {
+   "scan": 107,
+   "type": "Z",
+   "year": 1717,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1721,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 171,
    "type": "Z",
    "year": 1745,
@@ -59,6 +80,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

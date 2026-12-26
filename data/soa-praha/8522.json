@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal_id": "8522",
+ "portal": "ebadatelna",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8522",
+ "signature": "Miličín 02",
+ "parish": "Miličín",
+ "records": {
+  "N": "1660–1662",
+  "O": "1661–1673",
+  "Z": "1660–1673"
+ },
+ "scans": 58,
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1664,
+   "months": "II",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

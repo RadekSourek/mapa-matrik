@@ -44,10 +44,66 @@
  },
  "points": [
   {
+   "scan": 21,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1748,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1751,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1758,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 91,
    "type": "O",
    "year": 1767,
    "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1777,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1777,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1780,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1782,
+   "months": "I",
    "by": "RadekSourek"
   }
  ],

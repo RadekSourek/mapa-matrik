@@ -11,17 +11,56 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1704,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 81,
    "type": "N",
    "year": 1709,
    "months": "IX",
    "by": "mpeterka"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1715,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1724,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1725,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1730,
+   "months": "IX",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 240,
@@ -48,5 +87,25 @@
   "Bozkov",
   "Jesenný",
   "Roztoky u Se"
- ]
+ ],
+ "place_codes": {
+  "Benešov u Semil": 2470,
+  "Bítouchov": 147273,
+  "Bořkov": 149314,
+  "Hořensko": 149322,
+  "Chuchelna": 54836,
+  "Komárov": 80969,
+  "Lhota": 80977,
+  "Nedvězí": 149331,
+  "Pipice": 190063,
+  "Podmoklice": 147257,
+  "Proseč": 190071,
+  "Příkrý": 136034,
+  "Semily": 410802,
+  "Slaná": 149357,
+  "Spálov": 147281,
+  "Záhoří": 190098,
+  "Bozkov": 8745,
+  "Jesenný": 58971
+ }
 }

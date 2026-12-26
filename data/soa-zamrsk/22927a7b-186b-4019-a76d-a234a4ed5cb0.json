@@ -18,6 +18,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 29,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 55,
    "type": "O",
    "year": 1769,
@@ -25,17 +32,49 @@
    "by": "matriky-index"
   },
   {
+   "scan": 56,
+   "type": "O",
+   "year": 1769,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1771,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 70,
    "type": "O",
    "year": 1775,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1777,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

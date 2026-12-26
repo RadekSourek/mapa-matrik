@@ -91,6 +91,20 @@
    "by": "matriky-index"
   },
   {
+   "scan": 19,
+   "type": "N",
+   "year": 1749,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1749,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 22,
    "type": "N",
    "year": 1749,
@@ -98,6 +112,27 @@
    "months": "XII–II",
    "page": "34–35",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1750,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1751,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1751,
+   "months": "X",
+   "by": "RadekSourek"
   },
   {
    "scan": 33,
@@ -154,12 +189,26 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 67,
+   "type": "N",
+   "year": 1755,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 80,
    "type": "N",
    "year": 1756,
    "months": "X",
    "page": "150–151",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1757,
+   "months": "III",
+   "by": "RadekSourek"
   },
   {
    "scan": 89,
@@ -202,12 +251,26 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 119,
+   "type": "N",
+   "year": 1760,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 137,
    "type": "N",
    "year": 1762,
    "months": "XI",
    "page": "264–265",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1764,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 148,
@@ -234,6 +297,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 167,
+   "type": "N",
+   "year": 1766,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 169,
    "type": "N",
    "year": 1766,
@@ -247,6 +317,20 @@
    "year": 1768,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1746,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1751,
+   "months": "I",
+   "by": "RadekSourek"
   },
   {
    "scan": 189,
@@ -266,6 +350,20 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 196,
+   "type": "O",
+   "year": 1754,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1754,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 198,
    "type": "O",
    "year": 1754,
@@ -283,12 +381,26 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 200,
+   "type": "O",
+   "year": 1755,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 211,
    "type": "O",
    "year": 1757,
    "months": "I",
    "page": "60–61",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 218,
+   "type": "O",
+   "year": 1757,
+   "months": "XI",
+   "by": "RadekSourek"
   },
   {
    "scan": 221,
@@ -298,10 +410,31 @@
    "by": "pe-pan"
   },
   {
+   "scan": 225,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 238,
    "type": "O",
    "year": 1755,
    "by": "pe-pan"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1765,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1765,
+   "months": "XI",
+   "by": "RadekSourek"
   },
   {
    "scan": 262,
@@ -316,6 +449,13 @@
    "year": 1751,
    "months": "X",
    "by": "pe-pan"
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1753,
+   "months": "XII",
+   "by": "RadekSourek"
   },
   {
    "scan": 271,
@@ -615,6 +755,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 307,
+   "type": "Z",
+   "year": 1762,
+   "months": "V–VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 309,
    "type": "Z",
    "year": 1762,
@@ -622,6 +769,20 @@
    "months": "X–I",
    "page": "102–103",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1764,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1764,
+   "months": "IX",
+   "by": "RadekSourek"
   },
   {
    "scan": 318,
@@ -675,6 +836,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

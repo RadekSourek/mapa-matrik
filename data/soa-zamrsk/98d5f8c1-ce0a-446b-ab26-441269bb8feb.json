@@ -17,12 +17,30 @@
    "year": 1766,
    "months": "XI",
    "by": "mpeterka"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1768,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1783,
+   "months": "III",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 177,
@@ -41,5 +59,16 @@
   "Roztoky u Jilemnice",
   "Tampl",
   "Jilemnic"
- ]
+ ],
+ "place_codes": {
+  "Horní Sytová": 181773,
+  "Hrabačov": 59978,
+  "Jilemnice": 410888,
+  "Víchová nad Jizerou": 181781,
+  "Kundratice": 77178,
+  "Mříčná": 100200,
+  "Peřimov": 119539,
+  "Kruh": 75191,
+  "Roztoky u Jilemnice": 142565
+ }
 }

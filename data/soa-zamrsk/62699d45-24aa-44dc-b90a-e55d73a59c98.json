@@ -12,6 +12,13 @@
  },
  "points": [
   {
+   "scan": 27,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 229,
    "type": "Z",
    "year": 1758,
@@ -24,12 +31,30 @@
    "year": 1758,
    "months": "VIII",
    "by": "mpeterka"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1760,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1763,
+   "months": "V",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 328,
@@ -51,5 +76,19 @@
   "Tuhaň",
   "Želechy",
   "Nová Ves nad Pop"
- ]
+ ],
+ "place_codes": {
+  "Bezděčín": 157210,
+  "Černá": 143791,
+  "Chlum": 86738,
+  "Košov": 86746,
+  "Kotelsko": 180548,
+  "Lomnice nad Popelkou": 86754,
+  "Ploužnice": 86789,
+  "Rváčov": 143804,
+  "Skuhrov": 143812,
+  "Stružinec": 157236,
+  "Tuhaň": 157244,
+  "Želechy": 86797
+ }
 }

@@ -578,6 +578,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 230,
+   "type": "N",
+   "year": 1713,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 404,
    "type": "O",
    "year": 1706,
@@ -690,6 +697,13 @@
    "months": "I–II",
    "page": "67",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 434,
+   "type": "O",
+   "year": 1716,
+   "months": "V",
+   "by": "RadekSourek"
   },
   {
    "scan": 469,
@@ -1092,6 +1106,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 549,
+   "type": "Z",
+   "year": 1715,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 560,
    "type": "Z",
    "year": 1718,
@@ -1161,6 +1182,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

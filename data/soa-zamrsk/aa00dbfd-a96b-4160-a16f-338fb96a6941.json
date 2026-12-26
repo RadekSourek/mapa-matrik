@@ -30,12 +30,23 @@
    "year": 1783,
    "months": "X",
    "by": "mpeterka"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1775,
+   "months": "IX",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 49,
@@ -55,5 +66,21 @@
   "Úbislavice",
   "Zboží",
   "obvod kaple Le"
- ]
+ ],
+ "place_codes": {
+  "Nová Paka": 410276,
+  "Štikov": 163767,
+  "Vidochov": 181731,
+  "Vrchovina": 186511,
+  "Brdo": 9792,
+  "Krsmol": 9806,
+  "Roškopov": 141461,
+  "Stará Paka": 153826,
+  "Ústí": 141470,
+  "Česká Proseč": 172464,
+  "Chloumek": 172481,
+  "Štěpanice": 172502,
+  "Úbislavice": 172511,
+  "Zboží": 172529
+ }
 }

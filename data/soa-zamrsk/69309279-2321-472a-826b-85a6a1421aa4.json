@@ -45,12 +45,51 @@
    "year": 1778,
    "months": "VIII",
    "by": "mpeterka"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1776,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1778,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1780,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1781,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1783,
+   "months": "VI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 275,
@@ -60,5 +99,12 @@
   "Roškopov",
   "Stará Paka",
   "Ústí"
- ]
+ ],
+ "place_codes": {
+  "Brdo": 9792,
+  "Krsmol": 9806,
+  "Roškopov": 141461,
+  "Stará Paka": 153826,
+  "Ústí": 141470
+ }
 }

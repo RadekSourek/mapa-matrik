@@ -17,12 +17,79 @@
    "year": 1765,
    "months": "II",
    "by": "mpeterka"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1766,
+   "months": "II–III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1767,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1768,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1768,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1769,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1771,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1773,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1776,
+   "months": "IV",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 332,
@@ -40,5 +107,16 @@
   "Martinice",
   "Roztoky u Jilemnice",
   "Tampl"
- ]
+ ],
+ "place_codes": {
+  "Horní Sytová": 181773,
+  "Hrabačov": 59978,
+  "Jilemnice": 410888,
+  "Víchová nad Jizerou": 181781,
+  "Kundratice": 77178,
+  "Mříčná": 100200,
+  "Peřimov": 119539,
+  "Kruh": 75191,
+  "Roztoky u Jilemnice": 142565
+ }
 }

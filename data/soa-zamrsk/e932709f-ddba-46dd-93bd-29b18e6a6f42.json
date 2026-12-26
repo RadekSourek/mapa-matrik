@@ -12,6 +12,13 @@
  "scans": 584,
  "points": [
   {
+   "scan": 119,
+   "type": "N",
+   "year": 1694,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 227,
    "type": "N",
    "year": 1703,
@@ -1179,6 +1186,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

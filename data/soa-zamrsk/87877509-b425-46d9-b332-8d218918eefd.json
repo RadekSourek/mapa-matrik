@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "87877509-b425-46d9-b332-8d218918eefd",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/87877509-b425-46d9-b332-8d218918eefd",
+ "signature": "702",
+ "parish": "Krucemburk",
+ "places": [
+  "Benátky",
+  "Hluboká",
+  "Chlum",
+  "Kohoutov",
+  "Krucemburk",
+  "Nové Ransko",
+  "Řeka",
+  "Staré Ransko",
+  "U Svatého Vavřince",
+  "Vortová",
+  "Ždírec nad Doubravou"
+ ],
+ "place_codes": {
+  "Benátky": 195618,
+  "Hluboká": 39543,
+  "Kohoutov": 195626,
+  "Krucemburk": 76627,
+  "Nové Ransko": 195634,
+  "Staré Ransko": 154636,
+  "Ždírec nad Doubravou": 195642
+ },
+ "records": {
+  "N": "1664–1701",
+  "O": "1664–1701",
+  "Z": "1664–1701"
+ },
+ "scans": 184,
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1673,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1674,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1667,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1698,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "4b3c1959-9301-42c2-9e18-af0d3921560d",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4b3c1959-9301-42c2-9e18-af0d3921560d",
+ "signature": "5187A",
+ "parish": "Semily",
+ "places": [
+  "Benešov u Semil",
+  "Bítouchov",
+  "Blaživky",
+  "Bořkov",
+  "Chuchelna",
+  "Komárov",
+  "Krakov",
+  "Lhota",
+  "Nedvězí",
+  "Podmoklice",
+  "Proseč",
+  "Příkrý",
+  "Semily",
+  "Slaná",
+  "Spálov",
+  "Záhoří",
+  "Zákoutí",
+  "Bozkov",
+  "Jesenný",
+  "Roztoky u Semil"
+ ],
+ "place_codes": {
+  "Benešov u Semil": 2470,
+  "Bítouchov": 147273,
+  "Bořkov": 149314,
+  "Chuchelna": 54836,
+  "Komárov": 80969,
+  "Lhota": 80977,
+  "Nedvězí": 149331,
+  "Podmoklice": 147257,
+  "Proseč": 190071,
+  "Příkrý": 136034,
+  "Semily": 410802,
+  "Slaná": 149357,
+  "Spálov": 147281,
+  "Záhoří": 190098,
+  "Zákoutí": 410811,
+  "Bozkov": 8745,
+  "Jesenný": 58971,
+  "Roztoky u Semil": 142581
+ },
+ "records": {
+  "N": "1680–1681"
+ },
+ "scans": 22,
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1681,
+   "months": "VI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "ceb05960-7700-44d8-b808-c6bc883f7e73",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ceb05960-7700-44d8-b808-c6bc883f7e73",
+ "signature": "77-4",
+ "parish": "Kostelec nad Orlicí",
+ "places": [
+  "Čižiny",
+  "Doudleby nad Orlicí",
+  "Dubí",
+  "Dvůr",
+  "Koryta",
+  "Kostelec nad Orlicí",
+  "Kostelecká Lhota",
+  "Kozodry",
+  "Mnichovství",
+  "Příkazy",
+  "Slemeno",
+  "Tutleky",
+  "Vyhnánov",
+  "Vrbice"
+ ],
+ "place_codes": {
+  "Doudleby nad Orlicí": 31429,
+  "Dubí": 171956,
+  "Koryta": 70327,
+  "Kostelec nad Orlicí": 70190,
+  "Kostelecká Lhota": 70335,
+  "Kozodry": 70343,
+  "Slemeno": 161802,
+  "Tutleky": 171964,
+  "Vyhnánov": 31445,
+  "Vrbice": 51250
+ },
+ "records": {
+  "N": "1690–1723",
+  "O": "1690–1723",
+  "Z": "1690–1723"
+ },
+ "scans": 353,
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1712,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1716,
+   "months": "XII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

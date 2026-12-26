@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "d2e27a33-5a7e-4615-bbc0-ecf4fe8024ce",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d2e27a33-5a7e-4615-bbc0-ecf4fe8024ce",
+ "signature": "113-1",
+ "parish": "Nová Paka",
+ "places": [
+  "Brdo",
+  "Česká Proseč",
+  "Chloumek",
+  "Štěpanice",
+  "Úbislavice",
+  "Zboží",
+  "Kumburský Újezd",
+  "Stav",
+  "Studénka"
+ ],
+ "place_codes": {
+  "Brdo": 9792,
+  "Česká Proseč": 172464,
+  "Chloumek": 172481,
+  "Štěpanice": 172502,
+  "Úbislavice": 172511,
+  "Zboží": 172529,
+  "Kumburský Újezd": 158330,
+  "Stav": 172499,
+  "Studénka": 158348
+ },
+ "records": {
+  "N": "1670–1715",
+  "O": "1670–1715"
+ },
+ "scans": 198,
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1686,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1711,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1691,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1692,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1694,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1707,
+   "months": "VIII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

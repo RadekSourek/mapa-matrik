@@ -12,12 +12,54 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1685,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1707,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1712,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1716,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 91,
    "type": "O",
    "year": 1717,
    "months": "IV–XI",
    "page": "83–84",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1718,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1720,
+   "months": "X",
+   "by": "RadekSourek"
   },
   {
    "scan": 150,
@@ -35,6 +77,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 265,

@@ -32,6 +32,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 64,
+   "type": "N",
+   "year": 1742,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1743,
@@ -135,6 +142,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

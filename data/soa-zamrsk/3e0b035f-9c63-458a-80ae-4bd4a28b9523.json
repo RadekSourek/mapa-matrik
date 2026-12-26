@@ -11,11 +11,109 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1682,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1695,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1703,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1708,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1711,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1713,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1715,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1717,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1721,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1725,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 120,
    "type": "O",
    "year": 1726,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1729,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1731,
+   "months": "IV",
+   "by": "RadekSourek"
   },
   {
    "scan": 155,
@@ -25,11 +123,25 @@
    "by": "bammalus"
   },
   {
+   "scan": 171,
+   "type": "O",
+   "year": 1740,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 173,
    "type": "O",
    "year": 1741,
    "months": "I",
    "by": "bammalus"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1742,
+   "months": "II",
+   "by": "RadekSourek"
   },
   {
    "scan": 218,
@@ -51,6 +163,13 @@
    "year": 1757,
    "months": "X",
    "by": "bammalus"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1758,
+   "months": "IV",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -61,6 +180,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -25,6 +25,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 36,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 52,
    "type": "N",
    "year": 1736,
@@ -37,6 +44,13 @@
    "year": 1738,
    "months": "IX",
    "by": "bammalus"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1743,
+   "months": "VII",
+   "by": "RadekSourek"
   },
   {
    "scan": 130,
@@ -54,6 +68,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

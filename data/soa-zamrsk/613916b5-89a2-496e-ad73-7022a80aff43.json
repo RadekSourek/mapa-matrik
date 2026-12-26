@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "613916b5-89a2-496e-ad73-7022a80aff43",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/613916b5-89a2-496e-ad73-7022a80aff43",
+ "signature": "5243",
+ "parish": "Studenec",
+ "places": [
+  "Rovnáčov",
+  "Studenec"
+ ],
+ "place_codes": {
+  "Rovnáčov": 158267,
+  "Studenec": 158275
+ },
+ "records": {
+  "N": "1777–1840",
+  "O": "1777–1840",
+  "Z": "1777–1840"
+ },
+ "scans": 413,
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1784,
+   "months": "XI",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -11,6 +11,27 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1748,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1749,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1753,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 75,
    "type": "N",
    "year": 1757,
@@ -23,6 +44,20 @@
    "year": 1758,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1760,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1761,
+   "months": "VI",
+   "by": "RadekSourek"
   },
   {
    "scan": 105,
@@ -44,12 +79,30 @@
    "year": 1767,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1770,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1775,
+   "months": "IX",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-13"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -18,6 +18,13 @@
    "by": "mpeterka"
   },
   {
+   "scan": 46,
+   "type": "Z",
+   "year": 1747,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 64,
    "type": "Z",
    "year": 1756,
@@ -61,6 +68,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 142,
@@ -70,5 +81,12 @@
   "Roškopov",
   "Stará Paka",
   "Ústí"
- ]
+ ],
+ "place_codes": {
+  "Brdo": 9792,
+  "Krsmol": 9806,
+  "Roškopov": 141461,
+  "Stará Paka": 153826,
+  "Ústí": 141470
+ }
 }

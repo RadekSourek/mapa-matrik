@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "0c9a21e4-cc35-4c32-8a20-1d6d593dac55",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0c9a21e4-cc35-4c32-8a20-1d6d593dac55",
+ "signature": "548",
+ "parish": "Běstvina",
+ "places": [
+  "Běstvina",
+  "Drhotín",
+  "Hradílov",
+  "Javorka",
+  "Kubíkovy Duby",
+  "Lhotka",
+  "Ostružno",
+  "Počátky",
+  "Rostejn",
+  "Skalka",
+  "Spačice",
+  "Vestec"
+ ],
+ "place_codes": {
+  "Běstvina": 3247,
+  "Javorka": 123081,
+  "Kubíkovy Duby": 170721,
+  "Počátky": 410055,
+  "Rostejn": 3271,
+  "Spačice": 3280,
+  "Vestec": 3298
+ },
+ "records": {
+  "N": "1700–1726",
+  "O": "1700–1726",
+  "Z": "1700–1726"
+ },
+ "scans": 60,
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1704,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1706,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1708,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1710,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1712,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1717,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1719,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1720,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1708,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1703,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1721,
+   "year_to": 1722,
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

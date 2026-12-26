@@ -25,6 +25,55 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1635,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1638,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1641,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1642,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1644,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1646,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1646,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 151,
    "type": "N",
    "year": 1647,
@@ -32,17 +81,98 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 155,
+   "type": "N",
+   "year": 1648,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 180,
    "type": "N",
    "year": 1650,
    "months": "VII",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1650,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1652,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1652,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1654,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1656,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 328,
+   "type": "N",
+   "year": 1667,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1669,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 379,
+   "type": "N",
+   "year": 1671,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 400,
+   "type": "N",
+   "year": 1674,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 407,
+   "type": "N",
+   "year": 1675,
+   "months": "I",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-13"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -12,6 +12,27 @@
  "scans": 534,
  "points": [
   {
+   "scan": 79,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 362,
+   "type": "O",
+   "year": 1735,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 370,
+   "type": "O",
+   "year": 1737,
+   "months": "VIII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 438,
    "type": "O",
    "year": 1749,
@@ -26,6 +47,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

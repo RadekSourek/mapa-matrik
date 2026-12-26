@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "896b1d7c-3452-420b-9fbc-0f48adb19dbc",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/896b1d7c-3452-420b-9fbc-0f48adb19dbc",
+ "signature": "18-1",
+ "parish": "Černilov",
+ "places": [
+  "Bukovina",
+  "Černilov",
+  "Divec",
+  "Lejšovka",
+  "Librantice",
+  "Libřice",
+  "Výrava"
+ ],
+ "place_codes": {
+  "Bukovina": 16047,
+  "Černilov": 20231,
+  "Divec": 26255,
+  "Lejšovka": 79880,
+  "Librantice": 83488,
+  "Libřice": 83496,
+  "Výrava": 187674
+ },
+ "records": {
+  "N": "1718–1765",
+  "O": "1718–1765",
+  "Z": "1718–1765"
+ },
+ "scans": 567,
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1722,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1731,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1759,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1764,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 347,
+   "type": "O",
+   "year": 1752,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 371,
+   "type": "O",
+   "year": 1758,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

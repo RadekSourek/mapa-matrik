@@ -69,6 +69,13 @@
    "by": "patekova"
   },
   {
+   "scan": 417,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 588,
    "type": "Z",
    "year": 1770,
@@ -80,6 +87,10 @@
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

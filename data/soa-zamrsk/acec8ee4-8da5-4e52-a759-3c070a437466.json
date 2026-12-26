@@ -56,9 +56,37 @@
  },
  "points": [
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1774,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1776,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1774,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 81,
    "type": "Z",
    "year": 1771,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1772,
    "months": "IV",
    "by": "RadekSourek"
   }

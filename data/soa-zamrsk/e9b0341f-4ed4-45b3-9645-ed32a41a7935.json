@@ -198,6 +198,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 158,
+   "type": "N",
+   "year": 1775,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 166,
    "type": "N",
    "year": 1775,
@@ -251,6 +258,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

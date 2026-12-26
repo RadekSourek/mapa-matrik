@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "6f813f62-c3c6-4d59-9a10-5d993d5404f6",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6f813f62-c3c6-4d59-9a10-5d993d5404f6",
+ "signature": "47-13",
+ "parish": "Hořice",
+ "places": [
+  "Bašnice",
+  "Bříšťany",
+  "Dolní Dobrá Voda",
+  "Doubrava",
+  "Horní Dobrá Voda",
+  "Hořice",
+  "Chvalina",
+  "Libonice",
+  "Milovice u Hořic",
+  "Ostrov",
+  "Svatogothardská Lhota",
+  "Třebnouševes"
+ ],
+ "place_codes": {
+  "Bašnice": 1104,
+  "Bříšťany": 15067,
+  "Doubrava": 31151,
+  "Hořice": 410241,
+  "Chvalina": 45225,
+  "Libonice": 45217,
+  "Milovice u Hořic": 95206,
+  "Ostrov": 170127,
+  "Svatogothardská Lhota": 415251,
+  "Třebnouševes": 170135
+ },
+ "records": {
+  "Z": "1679–1723"
+ },
+ "scans": 152,
+ "points": [
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1710,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1713,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1714,
+   "year_to": 1715,
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1715,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1718,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1719,
+   "months": "X",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

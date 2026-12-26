@@ -1,0 +1,187 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "77772d9e-3b2c-46a8-bf42-e58319cac1bb",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/77772d9e-3b2c-46a8-bf42-e58319cac1bb",
+ "signature": "5303",
+ "parish": "Vysoké nad Jizerou",
+ "places": [
+  "Blansko",
+  "Havírna",
+  "Makov",
+  "Paseky nad Jizerou",
+  "Sklenařice",
+  "Stanový",
+  "Stará Ves",
+  "Horní Tříč",
+  "Dolní Tříč",
+  "Vysoké nad Jizerou",
+  "Helkovice",
+  "Jilem",
+  "Příkrý",
+  "Přívlaka",
+  "Roprachtice",
+  "Škodějov"
+ ],
+ "place_codes": {
+  "Blansko": 415090,
+  "Paseky nad Jizerou": 118206,
+  "Sklenařice": 148237,
+  "Stará Ves": 153907,
+  "Horní Tříč": 170879,
+  "Dolní Tříč": 198803,
+  "Vysoké nad Jizerou": 188301,
+  "Helkovice": 38237,
+  "Příkrý": 136034,
+  "Roprachtice": 141178,
+  "Škodějov": 162698
+ },
+ "records": {
+  "N": "1718–1745",
+  "O": "1718–1745",
+  "Z": "1718–1745"
+ },
+ "scans": 341,
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1725,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1733,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1736,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1737,
+   "months": "III–VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1737,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1738,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1718,
+   "months": "I–II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1720,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1721,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1723,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1723,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1732,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1729,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1742,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1745,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1745,
+   "months": "VIII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

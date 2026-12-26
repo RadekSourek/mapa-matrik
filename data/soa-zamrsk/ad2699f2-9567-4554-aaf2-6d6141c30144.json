@@ -17,6 +17,20 @@
    "year": 1750,
    "months": "V",
    "by": "bammalus"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1763,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1776,
+   "months": "IV",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
@@ -27,6 +41,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-19"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

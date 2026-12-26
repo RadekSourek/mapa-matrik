@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "34975f57-baf6-449a-b50a-72e414c2dc10",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/34975f57-baf6-449a-b50a-72e414c2dc10",
+ "signature": "4854",
+ "parish": "Semily",
+ "places": [
+  "Benešov u Semil",
+  "Chuchelna",
+  "Nedvězí",
+  "Proseč",
+  "Slaná",
+  "Záhoří",
+  "Bítouchov",
+  "Bozkov",
+  "Jesenný",
+  "Příkrý",
+  "Roztoky u Semil",
+  "Spálov",
+  "Trojánky"
+ ],
+ "place_codes": {
+  "Benešov u Semil": 2470,
+  "Chuchelna": 54836,
+  "Nedvězí": 149331,
+  "Proseč": 190071,
+  "Slaná": 149357,
+  "Záhoří": 190098,
+  "Bítouchov": 147273,
+  "Bozkov": 8745,
+  "Jesenný": 58971,
+  "Příkrý": 136034,
+  "Roztoky u Semil": 142581,
+  "Spálov": 147281
+ },
+ "records": {
+  "N": "1695–1746",
+  "O": "1695–1746",
+  "Z": "1695–1746"
+ },
+ "scans": 136,
+ "points": [
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1728,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1736,
+   "months": "I",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

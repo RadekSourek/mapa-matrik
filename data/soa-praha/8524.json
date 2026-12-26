@@ -49,12 +49,44 @@
    "year": 1681,
    "months": "X",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1696,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1698,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1699,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1700,
+   "months": "XI",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "xrojar-byte",
    "date": "2026-12-25"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

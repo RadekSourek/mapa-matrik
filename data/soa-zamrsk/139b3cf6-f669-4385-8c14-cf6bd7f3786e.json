@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "139b3cf6-f669-4385-8c14-cf6bd7f3786e",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/139b3cf6-f669-4385-8c14-cf6bd7f3786e",
+ "signature": "4926",
+ "parish": "Jilemnice",
+ "places": [
+  "Jilemnice"
+ ],
+ "place_codes": {
+  "Jilemnice": 410888
+ },
+ "records": {
+  "Z": "1770–1825"
+ },
+ "scans": 138,
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1771,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

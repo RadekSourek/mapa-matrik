@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "513f5d9b-fa5e-4829-836f-332bbea28ed8",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/513f5d9b-fa5e-4829-836f-332bbea28ed8",
+ "signature": "125-1",
+ "parish": "Petrovice",
+ "places": [
+  "Kanice",
+  "Lodín",
+  "Myštěves",
+  "Nerošov",
+  "Petrovice",
+  "Petrovičky",
+  "Podoliby",
+  "Pšánky",
+  "Domoslavice",
+  "Kouty",
+  "Lískovice",
+  "Sukorady",
+  "Sylvárův Újezd"
+ ],
+ "place_codes": {
+  "Kanice": 120111,
+  "Lodín": 86380,
+  "Myštěves": 100803,
+  "Nerošov": 103713,
+  "Petrovice": 120120,
+  "Petrovičky": 15075,
+  "Podoliby": 72516,
+  "Pšánky": 136476,
+  "Domoslavice": 30988,
+  "Kouty": 159395,
+  "Lískovice": 84905,
+  "Sukorady": 159409,
+  "Sylvárův Újezd": 30996
+ },
+ "records": {
+  "N": "1716–1759",
+  "O": "1716–1759",
+  "Z": "1716–1759"
+ },
+ "scans": 287,
+ "points": [
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1729,
+   "months": "V",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

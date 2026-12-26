@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal_id": "af91f7c3-6b96-4234-8296-b3163b3a9875",
+ "portal": "aron",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af91f7c3-6b96-4234-8296-b3163b3a9875",
+ "signature": "4875",
+ "parish": "Horní Branná",
+ "places": [
+  "Horní Branná",
+  "Valteřice",
+  "Dolní Branná",
+  "Benecko",
+  "Mrklov",
+  "Podžalí",
+  "Štěpanice",
+  "Štěpanická Lhota",
+  "Žalý"
+ ],
+ "place_codes": {
+  "Horní Branná": 42587,
+  "Valteřice": 176664,
+  "Benecko": 2135,
+  "Mrklov": 2160,
+  "Štěpanická Lhota": 2186,
+  "Žalý": 410829
+ },
+ "records": {
+  "N": "1661–1666",
+  "O": "1661–1666",
+  "Z": "1661–1666"
+ },
+ "scans": 90,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1662,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1662,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1664,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1664,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1664,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1664,
+   "months": "XII",
+   "by": "RadekSourek"
+  }
+ ],
+ "sources": [
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -19,6 +19,13 @@
    "by": "schranka"
   },
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1750,
+   "months": "II",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 80,
    "type": "N",
    "year": 1753,
@@ -53,12 +60,23 @@
    "type": "O",
    "year": 1743,
    "by": "schranka"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1765,
+   "months": "II",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 235

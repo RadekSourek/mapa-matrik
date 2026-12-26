@@ -39,12 +39,89 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1675,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1679,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1682,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1684,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1686,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1686,
+   "months": "IX",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1687,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1674,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1677,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1681,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 66,
    "type": "N",
    "year": 1686,
    "year_to": 1687,
    "page": "124–125",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1694,
+   "months": "II–V",
+   "by": "RadekSourek"
   },
   {
    "scan": 71,
@@ -65,6 +142,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

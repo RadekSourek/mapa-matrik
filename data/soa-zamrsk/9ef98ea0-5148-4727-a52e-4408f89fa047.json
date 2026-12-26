@@ -35,6 +35,13 @@
  },
  "points": [
   {
+   "scan": 45,
+   "type": "O",
+   "year": 1693,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 59,
    "type": "O",
    "year": 1711,
@@ -54,12 +61,23 @@
    "year": 1716,
    "months": "I",
    "by": "patekova"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1717,
+   "months": "II",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "patekova",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ]
 }

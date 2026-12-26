@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 32,
+   "type": "N",
+   "year": 1684,
+   "months": "XI",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 41,
    "type": "N",
    "year": 1685,
@@ -18,17 +25,77 @@
    "by": "mpeterka"
   },
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1686,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1686,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 53,
    "type": "N",
    "year": 1686,
    "months": "XII",
    "by": "mpeterka"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1687,
+   "months": "VI",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1688,
+   "months": "III",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1689,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1691,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1695,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1699,
+   "months": "IV",
+   "by": "RadekSourek"
   }
  ],
  "sources": [
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "RadekSourek",
+   "date": "2026-12-26"
   }
  ],
  "scans": 271

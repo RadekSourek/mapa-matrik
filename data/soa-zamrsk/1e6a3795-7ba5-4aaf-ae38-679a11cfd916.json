@@ -34,6 +34,13 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1767,
+   "months": "X",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 14,
    "type": "N",
    "year": 1768,
@@ -50,6 +57,13 @@
    "by": "VitZak"
   },
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1771,
+   "months": "I",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 26,
    "type": "N",
    "year": 1771,
@@ -57,6 +71,27 @@
    "months": "XII–VI",
    "page": "42–43",
    "by": "VitZak"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1775,
+   "months": "V",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1776,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1779,
+   "months": "II",
+   "by": "RadekSourek"
   }
  ],
  "sources": [

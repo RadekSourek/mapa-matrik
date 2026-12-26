@@ -42,6 +42,13 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "Z",
+   "year": 1744,
+   "months": "VII",
+   "by": "RadekSourek"
+  },
+  {
    "scan": 14,
    "type": "Z",
    "year": 1744,
@@ -53,6 +60,20 @@
    "type": "Z",
    "year": 1758,
    "months": "II",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1758,
+   "months": "IV",
+   "by": "RadekSourek"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1758,
+   "months": "V",
    "by": "RadekSourek"
   },
   {
